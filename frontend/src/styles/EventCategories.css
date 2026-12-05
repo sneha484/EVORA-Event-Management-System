@@ -1,0 +1,361 @@
+/* =========================================
+   EVORA EVENT CATEGORIES PAGE
+   BLACK + OLIVE GREEN + WHITE THEME
+========================================= */
+
+.evora-event-categories {
+    width: 90%;
+    max-width: 1300px;
+    margin: 140px auto 70px;
+    text-align: center;
+    color: #151812;
+}
+
+/* ================= MAIN HEADING ================= */
+
+.evora-event-categories h1 {
+    font-size: 44px;
+    color: #151812;
+    margin: 0 0 15px;
+    font-weight: 800;
+    letter-spacing: -0.5px;
+}
+
+.evora-event-categories > p {
+    color: #70746a;
+    font-size: 17px;
+    line-height: 1.6;
+    margin: 0 auto 55px;
+    max-width: 750px;
+}
+
+
+/* ================= CATEGORY GRID ================= */
+
+.evora-category-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(auto-fit, minmax(280px, 1fr));
+
+    gap: 30px;
+}
+
+
+/* ================= CATEGORY CARD ================= */
+
+.evora-category-card {
+    position: relative;
+
+    background: #ffffff;
+
+    border: 1px solid #e3e6dc;
+
+    border-radius: 24px;
+
+    padding: 40px 30px;
+
+    box-shadow:
+        0 12px 30px rgba(20, 25, 12, 0.08);
+
+    transition:
+        transform 0.35s ease,
+        box-shadow 0.35s ease,
+        border-color 0.35s ease;
+}
+
+.evora-category-card:hover {
+    transform: translateY(-10px);
+
+    border-color: #7a8735;
+
+    box-shadow:
+        0 20px 45px rgba(85, 107, 47, 0.20);
+}
+
+
+/* ================= CATEGORY ICON ================= */
+
+.evora-category-icon {
+    width: 90px;
+    height: 90px;
+
+    background: linear-gradient(
+        135deg,
+        #556b2f,
+        #7a8735
+    );
+
+    color: #ffffff;
+
+    border-radius: 50%;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    margin: 0 auto 25px;
+
+    font-size: 38px;
+
+    box-shadow:
+        0 10px 25px rgba(85, 107, 47, 0.25);
+
+    transition:
+        transform 0.35s ease,
+        box-shadow 0.35s ease;
+}
+
+.evora-category-card:hover .evora-category-icon {
+    transform: scale(1.08);
+
+    box-shadow:
+        0 12px 30px rgba(85, 107, 47, 0.35);
+}
+
+
+/* ================= CATEGORY TITLE ================= */
+
+.evora-category-card h2 {
+    font-size: 27px;
+
+    color: #191c15;
+
+    margin: 0 0 12px;
+
+    font-weight: 750;
+}
+
+
+/* ================= CATEGORY DESCRIPTION ================= */
+
+.evora-category-card p {
+    color: #6b6f65;
+
+    line-height: 1.7;
+
+    margin: 0 0 28px;
+
+    font-size: 15px;
+}
+
+
+/* ================= EXPLORE BUTTON ================= */
+
+.evora-category-card button {
+    width: 100%;
+
+    border: none;
+
+    background: linear-gradient(
+        135deg,
+        #556b2f,
+        #718238
+    );
+
+    color: #ffffff;
+
+    padding: 14px 35px;
+
+    border-radius: 12px;
+
+    font-size: 16px;
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition:
+        transform 0.3s ease,
+        background 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.evora-category-card button:hover {
+    background: linear-gradient(
+        135deg,
+        #718238,
+        #8a963f
+    );
+
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 10px 22px rgba(85, 107, 47, 0.30);
+}
+
+.evora-category-card button:active {
+    transform: translateY(0);
+}
+
+
+/* ================= WISHLIST BUTTON ================= */
+
+.evora-wishlist-icon {
+    position: absolute;
+
+    top: 15px;
+    right: 15px;
+
+    width: 42px;
+    height: 42px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    background: #f4f5ef;
+
+    border: 1px solid #dfe3d4;
+
+    border-radius: 50%;
+
+    font-size: 21px;
+
+    cursor: pointer;
+
+    transition:
+        transform 0.3s ease,
+        background 0.3s ease,
+        box-shadow 0.3s ease;
+
+    user-select: none;
+}
+
+.evora-wishlist-icon:hover {
+    transform: scale(1.12);
+
+    background: #e8ecdd;
+
+    box-shadow:
+        0 5px 15px rgba(85, 107, 47, 0.15);
+}
+
+
+/* ================= ACTIVE WISHLIST ================= */
+
+.evora-wishlist-icon.active {
+    background: #eef1df;
+
+    border-color: #cfd7b5;
+
+    color: #556b2f;
+}
+
+
+/* ================= CARD LINK ================= */
+
+.evora-category-card a {
+    text-decoration: none;
+
+    color: inherit;
+}
+
+
+/* ================= TABLET ================= */
+
+@media (max-width: 1000px) {
+
+    .evora-event-categories {
+        width: 92%;
+    }
+
+    .evora-event-categories h1 {
+        font-size: 38px;
+    }
+
+    .evora-category-grid {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+    }
+}
+
+
+/* ================= MOBILE ================= */
+
+@media (max-width: 768px) {
+
+    .evora-event-categories {
+        width: 92%;
+
+        margin: 110px auto 50px;
+    }
+
+    .evora-event-categories h1 {
+        font-size: 34px;
+    }
+
+    .evora-event-categories > p {
+        font-size: 15px;
+
+        margin-bottom: 35px;
+    }
+
+    .evora-category-grid {
+        grid-template-columns: 1fr;
+
+        gap: 22px;
+    }
+
+    .evora-category-card {
+        padding: 35px 25px;
+
+        border-radius: 20px;
+    }
+
+    .evora-category-icon {
+        width: 80px;
+        height: 80px;
+
+        font-size: 34px;
+    }
+
+    .evora-category-card h2 {
+        font-size: 25px;
+    }
+
+    .evora-category-card p {
+        font-size: 14px;
+    }
+}
+
+
+/* ================= SMALL MOBILE ================= */
+
+@media (max-width: 450px) {
+
+    .evora-event-categories {
+        margin-top: 95px;
+    }
+
+    .evora-event-categories h1 {
+        font-size: 30px;
+    }
+
+    .evora-event-categories > p {
+        font-size: 14px;
+    }
+
+    .evora-category-card {
+        padding: 30px 20px;
+    }
+
+    .evora-category-icon {
+        width: 70px;
+        height: 70px;
+
+        font-size: 30px;
+    }
+
+    .evora-category-card h2 {
+        font-size: 23px;
+    }
+
+    .evora-category-card button {
+        padding: 13px 20px;
+
+        font-size: 15px;
+    }
+}

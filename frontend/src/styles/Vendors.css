@@ -1,0 +1,404 @@
+/* =========================================================
+   EVORA - VENDORS PAGE
+   Theme: Black + Olive Green + White
+========================================================= */
+
+.vendors {
+    width: 90%;
+    max-width: 1250px;
+
+    margin: 100px auto;
+
+    color: #20231c;
+}
+
+
+/* ================= HEADING ================= */
+
+.vendors h2 {
+    text-align: center;
+
+    font-size: 46px;
+
+    color: #20231c;
+
+    font-weight: 800;
+
+    margin-bottom: 10px;
+}
+
+.vendors > p {
+    text-align: center;
+
+    color: #666;
+
+    margin: 12px auto 50px;
+
+    font-size: 17px;
+
+    max-width: 650px;
+
+    line-height: 1.6;
+}
+
+
+/* ================= VENDOR GRID ================= */
+
+.vendor-container {
+    display: grid;
+
+    grid-template-columns:
+        repeat(auto-fit, minmax(300px, 1fr));
+
+    gap: 30px;
+}
+
+
+/* ================= VENDOR CARD ================= */
+
+.vendor-card {
+    background: #ffffff;
+
+    border-radius: 24px;
+
+    overflow: hidden;
+
+    border: 1px solid #e5e8db;
+
+    box-shadow:
+        0 12px 35px rgba(0, 0, 0, 0.08);
+
+    transition: all 0.35s ease;
+
+    position: relative;
+}
+
+.vendor-card:hover {
+    transform: translateY(-10px);
+
+    border-color: #718238;
+
+    box-shadow:
+        0 20px 50px rgba(85, 107, 47, 0.20);
+}
+
+
+/* ================= IMAGE ================= */
+
+.vendor-card img {
+    width: 100%;
+
+    height: 250px;
+
+    object-fit: cover;
+
+    display: block;
+
+    transition: transform 0.45s ease;
+}
+
+.vendor-card:hover img {
+    transform: scale(1.06);
+}
+
+
+/* ================= IMAGE OVERLAY ================= */
+
+.vendor-card::after {
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 250px;
+
+    background:
+        linear-gradient(
+            to bottom,
+            transparent 55%,
+            rgba(0, 0, 0, 0.25)
+        );
+
+    pointer-events: none;
+}
+
+
+/* ================= CONTENT ================= */
+
+.vendor-content {
+    padding: 24px;
+}
+
+
+/* ================= TOP BADGES ================= */
+
+.vendor-top {
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    gap: 10px;
+
+    margin-bottom: 16px;
+}
+
+
+/* VERIFIED */
+
+.verified {
+    background: #eef1df;
+
+    color: #556b2f;
+
+    padding: 7px 12px;
+
+    border-radius: 20px;
+
+    font-size: 12px;
+
+    font-weight: 700;
+
+    display: flex;
+
+    gap: 6px;
+
+    align-items: center;
+
+    border: 1px solid #dfe5ca;
+}
+
+
+/* RATING */
+
+.rating {
+    background: #f5f6ef;
+
+    color: #68752f;
+
+    padding: 7px 12px;
+
+    border-radius: 20px;
+
+    font-size: 12px;
+
+    font-weight: 800;
+
+    display: flex;
+
+    gap: 6px;
+
+    align-items: center;
+
+    border: 1px solid #e2e5d8;
+}
+
+
+/* ================= VENDOR NAME ================= */
+
+.vendor-content h3 {
+    font-size: 25px;
+
+    color: #20231c;
+
+    margin: 0 0 7px;
+
+    font-weight: 800;
+}
+
+.vendor-content h4 {
+    color: #556b2f;
+
+    margin: 0 0 13px;
+
+    font-size: 15px;
+
+    font-weight: 700;
+}
+
+
+/* ================= LOCATION ================= */
+
+.vendor-content p {
+    text-align: left;
+
+    color: #666;
+
+    margin-bottom: 16px;
+
+    font-size: 14px;
+
+    line-height: 1.6;
+}
+
+
+/* ================= EXPERIENCE ================= */
+
+.experience {
+    display: inline-flex;
+
+    align-items: center;
+
+    background: #f0f3e5;
+
+    color: #556b2f;
+
+    padding: 8px 14px;
+
+    border-radius: 30px;
+
+    font-size: 13px;
+
+    font-weight: 700;
+
+    margin-bottom: 20px;
+
+    border: 1px solid #dfe5ca;
+}
+
+
+/* ================= BOOK NOW ================= */
+
+.vendor-content button {
+    width: 100%;
+
+    padding: 15px;
+
+    border: none;
+
+    border-radius: 12px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #556b2f,
+            #718238
+        );
+
+    color: #ffffff;
+
+    font-size: 16px;
+
+    font-weight: 800;
+
+    cursor: pointer;
+
+    transition: all 0.3s ease;
+
+    box-shadow:
+        0 8px 20px rgba(85, 107, 47, 0.20);
+}
+
+.vendor-content button:hover {
+    transform: translateY(-3px);
+
+    background:
+        linear-gradient(
+            135deg,
+            #718238,
+            #8a963f
+        );
+
+    box-shadow:
+        0 12px 30px rgba(85, 107, 47, 0.30);
+}
+
+.vendor-content button:active {
+    transform: translateY(-1px);
+}
+
+
+/* ================= TABLET ================= */
+
+@media (max-width: 900px) {
+
+    .vendors {
+        width: 92%;
+
+        margin: 80px auto;
+    }
+
+    .vendors h2 {
+        font-size: 38px;
+    }
+
+    .vendor-container {
+        gap: 25px;
+    }
+}
+
+
+/* ================= MOBILE ================= */
+
+@media (max-width: 600px) {
+
+    .vendors {
+        width: 92%;
+
+        margin: 65px auto;
+    }
+
+    .vendors h2 {
+        font-size: 32px;
+    }
+
+    .vendors > p {
+        font-size: 15px;
+
+        margin-bottom: 35px;
+    }
+
+    .vendor-container {
+        grid-template-columns: 1fr;
+
+        gap: 22px;
+    }
+
+    .vendor-card {
+        border-radius: 20px;
+    }
+
+    .vendor-card img {
+        height: 220px;
+    }
+
+    .vendor-card::after {
+        height: 220px;
+    }
+
+    .vendor-content {
+        padding: 20px;
+    }
+
+    .vendor-content h3 {
+        font-size: 22px;
+    }
+
+    .vendor-top {
+        align-items: flex-start;
+    }
+}
+
+
+/* ================= SMALL MOBILE ================= */
+
+@media (max-width: 400px) {
+
+    .vendor-top {
+        flex-direction: column;
+
+        align-items: flex-start;
+    }
+
+    .vendor-card img {
+        height: 200px;
+    }
+
+    .vendor-card::after {
+        height: 200px;
+    }
+}

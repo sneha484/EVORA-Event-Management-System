@@ -1,0 +1,393 @@
+/* ================================
+   EVORA BOOKING SUCCESS PAGE
+   Theme: White + Olive Green + Black
+================================ */
+
+.booking-success-page {
+  min-height: 100vh;
+
+  background: #f5f6f1;
+
+  padding: 100px 20px 70px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  box-sizing: border-box;
+}
+
+/* ================================
+   SUCCESS CARD
+================================ */
+
+.success-card {
+  width: 100%;
+  max-width: 700px;
+
+  background: #ffffff;
+
+  padding: 45px;
+
+  border-radius: 28px;
+
+  text-align: center;
+
+  border: 1px solid #e5e8db;
+
+  box-shadow: 0 20px 55px rgba(32, 35, 28, 0.10);
+
+  color: #20231c;
+
+  box-sizing: border-box;
+}
+
+/* ================================
+   SUCCESS ICON
+================================ */
+
+.success-icon {
+  width: 85px;
+  height: 85px;
+
+  margin: 0 auto 22px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  background: linear-gradient(
+    135deg,
+    #556b2f,
+    #718238
+  );
+
+  color: #ffffff;
+
+  font-size: 50px;
+
+  box-shadow:
+    0 12px 30px rgba(85, 107, 47, 0.25);
+}
+
+/* ================================
+   TITLE
+================================ */
+
+.success-card h1 {
+  font-size: 40px;
+
+  color: #20231c;
+
+  margin-bottom: 10px;
+
+  font-weight: 800;
+}
+
+/* ================================
+   MESSAGE
+================================ */
+
+.success-message {
+  color: #666666;
+
+  font-size: 16px;
+
+  margin-bottom: 30px;
+
+  line-height: 1.6;
+}
+
+/* ================================
+   BOOKING ID
+================================ */
+
+.booking-id-box {
+  background: #f5f6f1;
+
+  border: 1px solid #dfe4c9;
+
+  padding: 18px;
+
+  border-radius: 14px;
+
+  margin-bottom: 30px;
+}
+
+.booking-id-box span {
+  display: block;
+
+  color: #777b70;
+
+  font-size: 13px;
+
+  margin-bottom: 6px;
+}
+
+.booking-id-box strong {
+  color: #556b2f;
+
+  font-size: 22px;
+
+  letter-spacing: 1px;
+}
+
+/* ================================
+   SUCCESS DETAILS
+================================ */
+
+.success-details {
+  text-align: left;
+
+  border-top: 1px solid #e5e8db;
+
+  padding-top: 25px;
+}
+
+.success-details h2 {
+  color: #20231c;
+
+  margin-bottom: 20px;
+
+  font-size: 23px;
+}
+
+/* ================================
+   DETAIL ROW
+================================ */
+
+.detail-row {
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  gap: 20px;
+
+  padding: 15px 0;
+
+  border-bottom: 1px solid #eef0e8;
+}
+
+.detail-row span {
+  color: #666666;
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 8px;
+}
+
+.detail-row span svg {
+  color: #556b2f;
+}
+
+.detail-row strong {
+  color: #20231c;
+
+  text-align: right;
+}
+
+.detail-row .paid {
+  color: #556b2f;
+}
+
+/* ================================
+   SUCCESS NOTE
+================================ */
+
+.success-note {
+  margin-top: 25px;
+
+  padding: 20px;
+
+  background: #f7f8f1;
+
+  border: 1px solid #e5e8db;
+
+  border-radius: 14px;
+
+  text-align: left;
+}
+
+.success-note strong {
+  color: #556b2f;
+}
+
+.success-note p {
+  color: #666666;
+
+  margin-top: 8px;
+
+  line-height: 1.6;
+}
+
+/* ================================
+   ACTION BUTTONS
+================================ */
+
+.success-actions {
+  display: flex;
+
+  gap: 15px;
+
+  margin-top: 30px;
+}
+
+.success-actions button {
+  flex: 1;
+
+  padding: 14px;
+
+  border-radius: 11px;
+
+  cursor: pointer;
+
+  font-size: 15px;
+
+  font-weight: 700;
+
+  transition: 0.3s;
+}
+
+/* ================================
+   HOME BUTTON
+================================ */
+
+.home-btn {
+  border: none;
+
+  background: linear-gradient(
+    135deg,
+    #556b2f,
+    #718238
+  );
+
+  color: #ffffff;
+
+  box-shadow:
+    0 8px 20px rgba(85, 107, 47, 0.20);
+}
+
+.home-btn:hover {
+  background: linear-gradient(
+    135deg,
+    #718238,
+    #8a963f
+  );
+
+  transform: translateY(-3px);
+
+  box-shadow:
+    0 12px 28px rgba(85, 107, 47, 0.30);
+}
+
+/* ================================
+   EVENTS BUTTON
+================================ */
+
+.events-btn {
+  border: 1px solid #556b2f;
+
+  background: #ffffff;
+
+  color: #556b2f;
+}
+
+.events-btn:hover {
+  background: #eef1df;
+
+  color: #3f4f22;
+
+  transform: translateY(-3px);
+}
+
+/* ================================
+   EMPTY STATE
+================================ */
+
+.success-empty {
+  text-align: center;
+
+  padding: 100px 20px;
+
+  color: #20231c;
+}
+
+.success-empty button {
+  padding: 12px 25px;
+
+  border: none;
+
+  border-radius: 10px;
+
+  background: #556b2f;
+
+  color: #ffffff;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+.success-empty button:hover {
+  background: #718238;
+
+  transform: translateY(-2px);
+
+  box-shadow:
+    0 8px 20px rgba(85, 107, 47, 0.25);
+}
+
+/* ================================
+   MOBILE
+================================ */
+
+@media (max-width: 600px) {
+
+  .booking-success-page {
+    padding: 100px 15px 50px;
+  }
+
+  .success-card {
+    padding: 30px 20px;
+
+    border-radius: 22px;
+  }
+
+  .success-card h1 {
+    font-size: 32px;
+  }
+
+  .success-message {
+    font-size: 15px;
+  }
+
+  .success-icon {
+    width: 75px;
+    height: 75px;
+
+    font-size: 42px;
+  }
+
+  .detail-row {
+    flex-direction: column;
+
+    align-items: flex-start;
+
+    gap: 6px;
+  }
+
+  .detail-row strong {
+    text-align: left;
+  }
+
+  .success-actions {
+    flex-direction: column;
+  }
+
+}

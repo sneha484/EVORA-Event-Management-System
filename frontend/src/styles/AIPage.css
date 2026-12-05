@@ -1,0 +1,292 @@
+/* ==============================
+   EVORA AI DECORATION PAGE
+   ============================== */
+
+.ai-page {
+  min-height: 100vh;
+
+  background: #f5f7f2;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 120px 20px 60px;
+}
+
+
+/* ==============================
+   MAIN AI CARD
+   ============================== */
+
+.ai-card {
+  width: 100%;
+  max-width: 700px;
+
+  background: #ffffff;
+
+  border-radius: 25px;
+
+  padding: 40px;
+
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.12);
+
+  border: 1px solid #e3e7dc;
+
+  text-align: center;
+}
+
+
+/* ==============================
+   HEADING
+   ============================== */
+
+.ai-card h1 {
+  color: #556b2f;
+
+  margin-bottom: 15px;
+
+  font-size: 32px;
+  font-weight: 700;
+}
+
+
+/* ==============================
+   DESCRIPTION
+   ============================== */
+
+.ai-card p {
+  color: #555555;
+
+  margin-bottom: 30px;
+
+  font-size: 16px;
+
+  line-height: 1.6;
+}
+
+
+/* ==============================
+   UPLOAD BOX
+   ============================== */
+
+.upload-box {
+  width: 100%;
+  height: 320px;
+
+  border: 3px dashed #556b2f;
+
+  border-radius: 20px;
+
+  display: flex;
+  flex-direction: column;
+
+  justify-content: center;
+  align-items: center;
+
+  cursor: pointer;
+
+  margin-bottom: 25px;
+
+  background: #fafbf8;
+
+  transition: 0.3s ease;
+}
+
+
+.upload-box:hover {
+  background: #f0f3e8;
+
+  border-color: #465a25;
+}
+
+
+/* ==============================
+   UPLOAD ICON
+   ============================== */
+
+.upload-box span {
+  font-size: 55px;
+
+  margin-bottom: 10px;
+}
+
+
+/* ==============================
+   IMAGE PREVIEW
+   ============================== */
+
+.preview-img {
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+
+  border-radius: 17px;
+}
+
+
+/* ==============================
+   EVENT SELECT
+   ============================== */
+
+.ai-card select {
+  width: 100%;
+
+  padding: 15px;
+
+  border-radius: 10px;
+
+  border: 1px solid #d5d9ce;
+
+  margin-bottom: 20px;
+
+  font-size: 16px;
+
+  color: #333333;
+
+  background: #ffffff;
+
+  outline: none;
+
+  cursor: pointer;
+}
+
+
+.ai-card select:focus {
+  border-color: #556b2f;
+
+  box-shadow: 0 0 0 3px rgba(85, 107, 47, 0.12);
+}
+
+
+/* ==============================
+   AI BUTTON
+   ============================== */
+
+.ai-card button {
+  width: 100%;
+
+  padding: 15px;
+
+  border: none;
+
+  border-radius: 12px;
+
+  background: linear-gradient(
+    135deg,
+    #151713,
+    #556b2f
+  );
+
+  color: #ffffff;
+
+  font-size: 18px;
+
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: 0.3s ease;
+}
+
+
+.ai-card button:hover {
+  background: linear-gradient(
+    135deg,
+    #556b2f,
+    #151713
+  );
+
+  transform: translateY(-2px);
+
+  box-shadow: 0 8px 20px rgba(85, 107, 47, 0.25);
+}
+
+
+/* ==============================
+   IDEAS BOX
+   ============================== */
+
+.ideas-box {
+  margin-top: 30px;
+
+  background: #ffffff;
+
+  padding: 20px;
+
+  border-radius: 15px;
+
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+
+  border: 1px solid #e2e6dc;
+
+  text-align: left;
+}
+
+
+/* ==============================
+   IDEAS HEADING
+   ============================== */
+
+.ideas-box h2 {
+  color: #556b2f;
+
+  margin-bottom: 15px;
+
+  font-size: 22px;
+}
+
+
+/* ==============================
+   IDEAS LIST
+   ============================== */
+
+.ideas-box ul {
+  padding-left: 20px;
+}
+
+
+.ideas-box li {
+  margin: 12px 0;
+
+  font-size: 17px;
+
+  color: #333333;
+
+  line-height: 1.5;
+}
+
+
+/* ==============================
+   MOBILE RESPONSIVE
+   ============================== */
+
+@media (max-width: 768px) {
+
+  .ai-page {
+    padding: 100px 15px 40px;
+  }
+
+  .ai-card {
+    padding: 25px;
+
+    border-radius: 20px;
+  }
+
+  .ai-card h1 {
+    font-size: 26px;
+  }
+
+  .upload-box {
+    height: 250px;
+  }
+
+  .upload-box span {
+    font-size: 45px;
+  }
+
+  .ai-card button {
+    font-size: 16px;
+  }
+}

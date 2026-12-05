@@ -1,0 +1,318 @@
+/* =========================================
+   EVORA FOOTER
+   BLACK + OLIVE GREEN + WHITE THEME
+========================================= */
+
+.footer {
+    background: #0d0d0d;
+
+    color: #ffffff;
+
+    margin-top: 100px;
+
+    padding: 70px 8% 30px;
+
+    border-top: 1px solid #39401f;
+
+    box-shadow:
+        0 -10px 30px rgba(0, 0, 0, 0.15);
+}
+
+
+/* =========================================
+   FOOTER CONTAINER
+========================================= */
+
+.footer-container {
+    display: grid;
+
+    grid-template-columns:
+        repeat(auto-fit, minmax(220px, 1fr));
+
+    gap: 40px;
+
+    max-width: 1400px;
+
+    margin: auto;
+}
+
+
+/* =========================================
+   FOOTER BOX
+========================================= */
+
+.footer-box {
+    min-width: 0;
+}
+
+
+/* =========================================
+   EVORA LOGO / TITLE
+========================================= */
+
+.footer-box h2 {
+    color: #b6c76a;
+
+    margin: 0 0 20px;
+
+    font-size: 34px;
+
+    font-weight: 800;
+
+    letter-spacing: 0.5px;
+}
+
+
+/* =========================================
+   FOOTER HEADINGS
+========================================= */
+
+.footer-box h3 {
+    margin: 0 0 20px;
+
+    color: #ffffff;
+
+    font-size: 19px;
+
+    font-weight: 700;
+}
+
+
+/* =========================================
+   FOOTER DESCRIPTION
+========================================= */
+
+.footer-box p {
+    color: #cccccc;
+
+    line-height: 1.8;
+
+    font-size: 15px;
+
+    margin: 0 0 12px;
+}
+
+
+/* =========================================
+   FOOTER LINKS
+========================================= */
+
+.footer-box a {
+    display: block;
+
+    color: #cccccc;
+
+    text-decoration: none;
+
+    margin-bottom: 12px;
+
+    font-size: 15px;
+
+    transition:
+        color 0.3s ease,
+        transform 0.3s ease;
+}
+
+.footer-box a:hover {
+    color: #b6c76a;
+
+    transform: translateX(5px);
+}
+
+
+/* =========================================
+   SOCIAL ICONS
+========================================= */
+
+.social-icons {
+    display: flex;
+
+    align-items: center;
+
+    gap: 18px;
+
+    margin-top: 20px;
+
+    font-size: 22px;
+}
+
+
+/* =========================================
+   SOCIAL SVG ICONS
+========================================= */
+
+.social-icons svg {
+    cursor: pointer;
+
+    color: #cccccc;
+
+    transition:
+        color 0.3s ease,
+        transform 0.3s ease;
+}
+
+.social-icons svg:hover {
+    color: #9aaa4b;
+
+    transform:
+        translateY(-5px)
+        scale(1.08);
+}
+
+
+/* =========================================
+   FOOTER DIVIDER
+========================================= */
+
+.footer hr {
+    max-width: 1400px;
+
+    margin: 45px auto 20px;
+
+    border: none;
+
+    border-top:
+        1px solid #39401f;
+}
+
+
+/* =========================================
+   COPYRIGHT
+========================================= */
+
+.copyright {
+    text-align: center;
+
+    color: #888888;
+
+    font-size: 13px;
+
+    margin: 0;
+}
+
+
+/* =========================================
+   COPYRIGHT HIGHLIGHT
+========================================= */
+
+.copyright span {
+    color: #b6c76a;
+
+    font-weight: 600;
+}
+
+
+/* =========================================
+   FOOTER HOVER GLOW
+========================================= */
+
+.footer-box:first-child h2 {
+    text-shadow:
+        0 0 18px rgba(182, 199, 106, 0.15);
+}
+
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 900px) {
+
+    .footer {
+        padding:
+            60px 6% 25px;
+    }
+
+    .footer-container {
+        grid-template-columns:
+            repeat(2, 1fr);
+
+        gap: 35px;
+    }
+
+    .footer-box h2 {
+        font-size: 30px;
+    }
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+
+    .footer {
+        margin-top: 70px;
+
+        padding:
+            50px 25px 25px;
+    }
+
+    .footer-container {
+        grid-template-columns: 1fr;
+
+        gap: 30px;
+    }
+
+    .footer-box {
+        text-align: center;
+    }
+
+    .footer-box h2 {
+        font-size: 30px;
+    }
+
+    .footer-box h3 {
+        font-size: 18px;
+    }
+
+    .footer-box p,
+    .footer-box a {
+        font-size: 14px;
+    }
+
+    .footer-box a:hover {
+        transform: none;
+    }
+
+    .social-icons {
+        justify-content: center;
+
+        gap: 20px;
+    }
+
+    .footer hr {
+        margin:
+            35px 0 18px;
+    }
+
+    .copyright {
+        font-size: 12px;
+
+        line-height: 1.6;
+    }
+}
+
+
+/* =========================================
+   VERY SMALL DEVICES
+========================================= */
+
+@media (max-width: 400px) {
+
+    .footer {
+        padding:
+            45px 18px 20px;
+    }
+
+    .footer-box h2 {
+        font-size: 27px;
+    }
+
+    .social-icons {
+        gap: 16px;
+
+        font-size: 20px;
+    }
+}

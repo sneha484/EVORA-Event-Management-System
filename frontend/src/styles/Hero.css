@@ -1,0 +1,354 @@
+/* =========================================
+   EVORA HERO SECTION
+   BLACK + OLIVE GREEN + WHITE THEME
+========================================= */
+
+.hero {
+    width: 100%;
+    height: 100vh;
+
+    min-height: 650px;
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    position: relative;
+}
+
+
+/* =========================================
+   OVERLAY
+========================================= */
+
+.overlay {
+    width: 100%;
+    height: 100%;
+
+    background:
+        linear-gradient(
+            135deg,
+            rgba(0, 0, 0, 0.78),
+            rgba(30, 38, 18, 0.58),
+            rgba(0, 0, 0, 0.72)
+        );
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    text-align: center;
+
+    padding: 20px;
+
+    box-sizing: border-box;
+}
+
+
+/* =========================================
+   HERO CONTENT
+========================================= */
+
+.hero-content {
+    color: #ffffff;
+
+    max-width: 950px;
+
+    animation:
+        heroFade 1s ease forwards;
+}
+
+
+/* =========================================
+   HERO TITLE
+========================================= */
+
+.hero-content h1 {
+    font-size: 70px;
+
+    font-weight: 800;
+
+    line-height: 1.1;
+
+    margin: 0 0 20px;
+
+    color: #ffffff;
+
+    letter-spacing: -1px;
+
+    text-shadow:
+        0 5px 25px rgba(0, 0, 0, 0.55);
+}
+
+
+/* =========================================
+   HIGHLIGHT TEXT
+========================================= */
+
+.hero-content h1 span {
+    color: #b6c76a;
+
+    text-shadow:
+        0 0 25px rgba(182, 199, 106, 0.25);
+}
+
+
+/* =========================================
+   HERO DESCRIPTION
+========================================= */
+
+.hero-content p {
+    font-size: 24px;
+
+    line-height: 1.6;
+
+    margin: 0 auto 40px;
+
+    max-width: 750px;
+
+    color: #eeeeee;
+}
+
+
+/* =========================================
+   HERO BUTTONS
+========================================= */
+
+.hero-buttons {
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    gap: 20px;
+
+    flex-wrap: wrap;
+}
+
+
+/* =========================================
+   PRIMARY BUTTON
+========================================= */
+
+.btn-primary {
+    background:
+        linear-gradient(
+            135deg,
+            #556b2f,
+            #788638
+        );
+
+    color: #ffffff;
+
+    border: 1px solid #9aaa4b;
+
+    padding: 18px 45px;
+
+    border-radius: 50px;
+
+    font-size: 18px;
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+    text-decoration: none;
+
+    transition:
+        transform 0.3s ease,
+        background 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.btn-primary:hover {
+    transform: translateY(-3px) scale(1.03);
+
+    background:
+        linear-gradient(
+            135deg,
+            #718238,
+            #9aaa4b
+        );
+
+    box-shadow:
+        0 10px 30px
+        rgba(120, 134, 56, 0.40);
+}
+
+
+/* =========================================
+   SECONDARY BUTTON
+========================================= */
+
+.btn-secondary {
+    background: transparent;
+
+    color: #ffffff;
+
+    border: 2px solid #b6c76a;
+
+    padding: 16px 43px;
+
+    border-radius: 50px;
+
+    font-size: 18px;
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+    text-decoration: none;
+
+    transition:
+        background 0.3s ease,
+        color 0.3s ease,
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.btn-secondary:hover {
+    background: #b6c76a;
+
+    color: #171a12;
+
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 10px 25px
+        rgba(182, 199, 106, 0.30);
+}
+
+
+/* =========================================
+   HERO ANIMATION
+========================================= */
+
+@keyframes heroFade {
+
+    from {
+        opacity: 0;
+
+        transform:
+            translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+
+        transform:
+            translateY(0);
+    }
+}
+
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 900px) {
+
+    .hero {
+        min-height: 600px;
+    }
+
+    .hero-content h1 {
+        font-size: 52px;
+    }
+
+    .hero-content p {
+        font-size: 20px;
+
+        max-width: 650px;
+    }
+
+    .btn-primary,
+    .btn-secondary {
+        padding:
+            15px 35px;
+
+        font-size: 16px;
+    }
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+
+    .hero {
+        height: 85vh;
+
+        min-height: 560px;
+    }
+
+    .overlay {
+        padding:
+            20px;
+    }
+
+    .hero-content h1 {
+        font-size: 38px;
+
+        line-height: 1.15;
+
+        letter-spacing: 0;
+    }
+
+    .hero-content p {
+        font-size: 16px;
+
+        line-height: 1.6;
+
+        margin-bottom: 30px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+
+        width: 100%;
+
+        gap: 12px;
+    }
+
+    .btn-primary,
+    .btn-secondary {
+        width: 85%;
+
+        padding:
+            14px 25px;
+
+        font-size: 16px;
+
+        box-sizing: border-box;
+    }
+}
+
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 400px) {
+
+    .hero {
+        min-height: 520px;
+    }
+
+    .hero-content h1 {
+        font-size: 32px;
+    }
+
+    .hero-content p {
+        font-size: 15px;
+    }
+
+    .btn-primary,
+    .btn-secondary {
+        width: 90%;
+    }
+}

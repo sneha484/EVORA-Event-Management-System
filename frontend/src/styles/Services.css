@@ -1,0 +1,236 @@
+/* =========================================================
+   EVORA SERVICES PAGE
+   Theme: White + Olive Green
+========================================================= */
+
+.services {
+    width: 90%;
+
+    max-width: 1400px;
+
+    margin: 100px auto;
+
+    text-align: center;
+
+    color: #20241b;
+}
+
+
+/* ================= HEADING ================= */
+
+.services h2 {
+    font-size: 48px;
+
+    color: #20241b;
+
+    font-weight: 800;
+
+    margin-bottom: 10px;
+}
+
+.services > p {
+    color: #666b5c;
+
+    font-size: 18px;
+
+    margin: 15px auto 50px;
+
+    max-width: 650px;
+
+    line-height: 1.7;
+}
+
+
+/* ================= GRID ================= */
+
+.service-container {
+    display: grid;
+
+    grid-template-columns:
+        repeat(auto-fit, minmax(280px, 1fr));
+
+    gap: 30px;
+}
+
+
+/* ================= CARD ================= */
+
+.service-card {
+    background: #ffffff;
+
+    padding: 38px;
+
+    border-radius: 22px;
+
+    text-align: left;
+
+    border: 1px solid #dfe4c9;
+
+    box-shadow:
+        0 10px 30px rgba(70, 80, 40, 0.08);
+
+    transition: 0.35s;
+}
+
+.service-card:hover {
+    transform: translateY(-8px);
+
+    border-color: #788638;
+
+    box-shadow:
+        0 20px 45px rgba(120, 134, 56, 0.15);
+}
+
+
+/* ================= ICON ================= */
+
+.icon {
+    width: 90px;
+    height: 90px;
+
+    border-radius: 22px;
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    font-size: 42px;
+
+    color: #ffffff;
+
+    background:
+        linear-gradient(
+            135deg,
+            #68752f,
+            #9aaa4b
+        );
+
+    margin-bottom: 25px;
+
+    transition: 0.35s;
+
+    box-shadow:
+        0 10px 25px rgba(104, 117, 47, 0.20);
+}
+
+.service-card:hover .icon {
+    transform:
+        rotate(-6deg)
+        scale(1.06);
+
+    background:
+        linear-gradient(
+            135deg,
+            #788638,
+            #a8b85b
+        );
+}
+
+
+/* ================= TITLE ================= */
+
+.service-card h3 {
+    font-size: 30px;
+
+    color: #20241b;
+
+    margin-bottom: 15px;
+
+    font-weight: 700;
+}
+
+
+/* ================= DESCRIPTION ================= */
+
+.service-card p {
+    color: #55594d;
+
+    font-size: 16px;
+
+    line-height: 1.8;
+
+    margin-bottom: 30px;
+}
+
+
+/* ================= BUTTON ================= */
+
+.service-card button {
+    border: none;
+
+    background:
+        linear-gradient(
+            135deg,
+            #68752f,
+            #9aaa4b
+        );
+
+    color: #ffffff;
+
+    padding: 14px 32px;
+
+    border-radius: 50px;
+
+    font-size: 17px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+
+    box-shadow:
+        0 8px 20px rgba(104, 117, 47, 0.20);
+}
+
+.service-card button:hover {
+    transform: translateY(-2px) scale(1.03);
+
+    background:
+        linear-gradient(
+            135deg,
+            #788638,
+            #a8b85b
+        );
+
+    box-shadow:
+        0 12px 28px rgba(120, 134, 56, 0.28);
+}
+
+
+/* ================= MOBILE ================= */
+
+@media (max-width: 700px) {
+
+    .services {
+        width: 92%;
+
+        margin: 70px auto;
+    }
+
+    .services h2 {
+        font-size: 36px;
+    }
+
+    .services > p {
+        font-size: 16px;
+
+        margin-bottom: 35px;
+    }
+
+    .service-container {
+        grid-template-columns: 1fr;
+
+        gap: 22px;
+    }
+
+    .service-card {
+        padding: 28px;
+    }
+
+    .service-card h3 {
+        font-size: 26px;
+    }
+
+}

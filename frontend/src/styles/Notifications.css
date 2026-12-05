@@ -1,0 +1,499 @@
+/* =========================================
+   EVORA NOTIFICATIONS PAGE
+   BLACK + OLIVE GREEN + WHITE THEME
+========================================= */
+
+.notifications-page {
+    min-height: 100vh;
+
+    padding: 120px 6% 100px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #f5f7f2,
+            #ffffff 55%,
+            #eef1df
+        );
+
+    box-sizing: border-box;
+}
+
+
+/* =========================================
+   HEADER
+========================================= */
+
+.notifications-header {
+    max-width: 1000px;
+
+    margin: 0 auto 25px;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: flex-end;
+
+    gap: 20px;
+}
+
+
+/* =========================================
+   HEADER LABEL
+========================================= */
+
+.notification-label {
+    display: block;
+
+    color: #556b2f;
+
+    font-size: 13px;
+
+    font-weight: 800;
+
+    letter-spacing: 2px;
+}
+
+
+/* =========================================
+   MAIN HEADING
+========================================= */
+
+.notifications-header h1 {
+    margin: 8px 0;
+
+    font-size: 42px;
+
+    line-height: 1.2;
+
+    font-weight: 800;
+
+    color: #151812;
+}
+
+
+/* =========================================
+   HEADER DESCRIPTION
+========================================= */
+
+.notifications-header p {
+    margin: 0;
+
+    color: #70746a;
+
+    font-size: 16px;
+
+    line-height: 1.6;
+}
+
+
+/* =========================================
+   MARK ALL BUTTON
+========================================= */
+
+.mark-all-btn {
+    border: none;
+
+    background:
+        linear-gradient(
+            135deg,
+            #556b2f,
+            #718238
+        );
+
+    color: #ffffff;
+
+    padding: 12px 18px;
+
+    border-radius: 12px;
+
+    font-size: 14px;
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+    white-space: nowrap;
+
+    transition:
+        transform 0.3s ease,
+        background 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+
+/* =========================================
+   MARK ALL HOVER
+========================================= */
+
+.mark-all-btn:hover {
+    background:
+        linear-gradient(
+            135deg,
+            #718238,
+            #8a963f
+        );
+
+    transform:
+        translateY(-2px);
+
+    box-shadow:
+        0 8px 18px
+        rgba(85, 107, 47, 0.25);
+}
+
+
+/* =========================================
+   NOTIFICATION COUNT
+========================================= */
+
+.notification-count {
+    max-width: 1000px;
+
+    margin: 0 auto 15px;
+
+    color: #556b2f;
+
+    font-size: 14px;
+
+    font-weight: 700;
+}
+
+
+/* =========================================
+   NOTIFICATION LIST
+========================================= */
+
+.notifications-list {
+    max-width: 1000px;
+
+    margin: auto;
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 14px;
+}
+
+
+/* =========================================
+   NOTIFICATION CARD
+========================================= */
+
+.notification-card {
+    display: flex;
+
+    align-items: center;
+
+    gap: 18px;
+
+    background: #ffffff;
+
+    padding: 20px;
+
+    border-radius: 18px;
+
+    border:
+        1px solid #e2e5dc;
+
+    box-shadow:
+        0 7px 20px
+        rgba(20, 25, 12, 0.06);
+
+    cursor: pointer;
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        border-color 0.3s ease;
+}
+
+
+/* =========================================
+   CARD HOVER
+========================================= */
+
+.notification-card:hover {
+    transform:
+        translateY(-3px);
+
+    border-color:
+        #cbd3b5;
+
+    box-shadow:
+        0 12px 28px
+        rgba(20, 25, 12, 0.10);
+}
+
+
+/* =========================================
+   UNREAD NOTIFICATION
+========================================= */
+
+.notification-card.unread {
+    background: #f9fbf5;
+
+    border-left:
+        4px solid #556b2f;
+}
+
+
+/* =========================================
+   NOTIFICATION ICON
+========================================= */
+
+.notification-icon {
+    min-width: 55px;
+
+    width: 55px;
+
+    height: 55px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    background:
+        #eef2e5;
+
+    border:
+        1px solid #dfe5d2;
+
+    border-radius: 15px;
+
+    font-size: 27px;
+
+    color: #556b2f;
+
+    flex-shrink: 0;
+}
+
+
+/* =========================================
+   NOTIFICATION CONTENT
+========================================= */
+
+.notification-content {
+    flex: 1;
+
+    min-width: 0;
+}
+
+
+/* =========================================
+   TITLE ROW
+========================================= */
+
+.notification-title-row {
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+}
+
+
+/* =========================================
+   TITLE
+========================================= */
+
+.notification-title-row h3 {
+    margin: 0;
+
+    font-size: 18px;
+
+    line-height: 1.4;
+
+    font-weight: 750;
+
+    color: #20231c;
+}
+
+
+/* =========================================
+   DESCRIPTION
+========================================= */
+
+.notification-content p {
+    margin: 6px 0;
+
+    color: #666;
+
+    font-size: 15px;
+
+    line-height: 1.5;
+}
+
+
+/* =========================================
+   TIME
+========================================= */
+
+.notification-content small {
+    color: #969990;
+
+    font-size: 13px;
+}
+
+
+/* =========================================
+   UNREAD DOT
+========================================= */
+
+.unread-dot {
+    width: 8px;
+
+    height: 8px;
+
+    min-width: 8px;
+
+    background:
+        #556b2f;
+
+    border-radius: 50%;
+
+    box-shadow:
+        0 0 0 3px
+        rgba(85, 107, 47, 0.10);
+}
+
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 900px) {
+
+    .notifications-page {
+        padding:
+            110px 4% 80px;
+    }
+
+    .notifications-header h1 {
+        font-size: 36px;
+    }
+
+    .notifications-list,
+    .notification-count,
+    .notifications-header {
+        max-width: 100%;
+    }
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 650px) {
+
+    .notifications-page {
+        padding:
+            100px 15px 80px;
+    }
+
+    .notifications-header {
+        align-items: flex-start;
+
+        flex-direction: column;
+
+        gap: 15px;
+    }
+
+    .notifications-header h1 {
+        font-size: 32px;
+    }
+
+    .notifications-header p {
+        font-size: 15px;
+    }
+
+    .mark-all-btn {
+        width: 100%;
+
+        padding: 13px;
+    }
+
+    .notification-card {
+        padding: 15px;
+
+        gap: 12px;
+
+        border-radius: 15px;
+    }
+
+    .notification-icon {
+        min-width: 48px;
+
+        width: 48px;
+
+        height: 48px;
+
+        font-size: 23px;
+
+        border-radius: 12px;
+    }
+
+    .notification-title-row {
+        gap: 7px;
+    }
+
+    .notification-title-row h3 {
+        font-size: 16px;
+    }
+
+    .notification-content p {
+        font-size: 14px;
+
+        line-height: 1.45;
+    }
+
+    .notification-content small {
+        font-size: 12px;
+    }
+}
+
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 400px) {
+
+    .notifications-page {
+        padding:
+            95px 12px 70px;
+    }
+
+    .notifications-header h1 {
+        font-size: 28px;
+    }
+
+    .notification-card {
+        padding: 13px;
+
+        gap: 10px;
+    }
+
+    .notification-icon {
+        min-width: 44px;
+
+        width: 44px;
+
+        height: 44px;
+
+        font-size: 20px;
+    }
+
+    .notification-title-row h3 {
+        font-size: 15px;
+    }
+
+    .notification-content p {
+        font-size: 13px;
+    }
+}

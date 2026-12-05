@@ -1,0 +1,207 @@
+/* ==============================
+   EVORA FLOATING CHAT WINDOW
+   ============================== */
+
+.chat-window {
+  position: fixed;
+  right: 100px;
+  bottom: 25px;
+  width: 330px;
+  height: 430px;
+
+  background: #ffffff;
+  border-radius: 18px;
+  overflow: hidden;
+
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.25);
+
+  border: 1px solid #dfe5d2;
+  z-index: 1000;
+
+  display: flex;
+  flex-direction: column;
+}
+
+
+/* ==============================
+   CHAT HEADER
+   Scoped to chat-window
+   ============================== */
+
+.chat-window .chat-header {
+  background: #10120e;
+  color: #ffffff;
+
+  padding: 16px 18px;
+
+  font-size: 18px;
+  font-weight: 600;
+
+  border-bottom: 2px solid #556b2f;
+}
+
+
+/* ==============================
+   CHAT BODY
+   ============================== */
+
+.chat-window .chat-body {
+  flex: 1;
+
+  overflow-y: auto;
+
+  padding: 15px;
+
+  background: #f5f7f2;
+}
+
+
+/* ==============================
+   USER MESSAGE
+   ============================== */
+
+.chat-window .user-msg {
+  background: #556b2f;
+  color: #ffffff;
+
+  padding: 10px 13px;
+
+  border-radius: 14px;
+
+  margin-bottom: 12px;
+  margin-left: 60px;
+
+  font-size: 14px;
+  line-height: 1.4;
+
+  word-wrap: break-word;
+}
+
+
+/* ==============================
+   AI MESSAGE
+   ============================== */
+
+.chat-window .ai-msg {
+  background: #ffffff;
+  color: #222222;
+
+  padding: 10px 13px;
+
+  border-radius: 14px;
+
+  margin-bottom: 12px;
+  margin-right: 60px;
+
+  font-size: 14px;
+  line-height: 1.4;
+
+  border: 1px solid #e1e5dc;
+
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+
+  word-wrap: break-word;
+}
+
+
+/* ==============================
+   CHAT FOOTER
+   ============================== */
+
+.chat-window .chat-footer {
+  display: flex;
+
+  background: #ffffff;
+
+  border-top: 1px solid #e5e5e5;
+
+  padding: 8px;
+}
+
+
+/* ==============================
+   INPUT
+   ============================== */
+
+.chat-window .chat-footer input {
+  flex: 1;
+
+  border: 1px solid #dddddd;
+  border-radius: 10px;
+
+  outline: none;
+
+  padding: 11px 12px;
+
+  font-size: 14px;
+
+  color: #222222;
+  background: #ffffff;
+}
+
+
+.chat-window .chat-footer input::placeholder {
+  color: #888888;
+}
+
+
+.chat-window .chat-footer input:focus {
+  border-color: #556b2f;
+}
+
+
+/* ==============================
+   SEND BUTTON
+   ============================== */
+
+.chat-window .chat-footer button {
+  border: none;
+
+  background: #556b2f;
+  color: #ffffff;
+
+  padding: 0 18px;
+
+  margin-left: 7px;
+
+  border-radius: 10px;
+
+  cursor: pointer;
+
+  font-size: 14px;
+  font-weight: 500;
+
+  transition: 0.2s ease;
+}
+
+
+.chat-window .chat-footer button:hover {
+  background: #465a25;
+}
+
+
+/* ==============================
+   MOBILE
+   ============================== */
+
+@media (max-width: 600px) {
+
+  .chat-window {
+    right: 15px;
+    bottom: 15px;
+
+    width: calc(100% - 30px);
+    max-width: 330px;
+
+    height: 420px;
+  }
+
+  .chat-window .user-msg {
+    margin-left: 35px;
+  }
+
+  .chat-window .ai-msg {
+    margin-right: 35px;
+  }
+
+}

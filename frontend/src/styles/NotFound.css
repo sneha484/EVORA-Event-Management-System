@@ -1,0 +1,222 @@
+/* =========================================
+   EVORA 404 NOT FOUND PAGE
+   BLACK + OLIVE GREEN + WHITE THEME
+========================================= */
+
+.notfound-page {
+    width: 100%;
+    min-height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+
+    justify-content: center;
+    align-items: center;
+
+    padding: 30px;
+
+    box-sizing: border-box;
+
+    background:
+        radial-gradient(
+            circle at top,
+            #30391f 0%,
+            #171a12 35%,
+            #0d0d0d 75%
+        );
+
+    text-align: center;
+
+    color: #ffffff;
+
+    overflow: hidden;
+}
+
+
+/* =========================================
+   404 NUMBER
+========================================= */
+
+.notfound-page h1 {
+    margin: 0;
+
+    font-size: 130px;
+
+    line-height: 1;
+
+    font-weight: 900;
+
+    letter-spacing: 5px;
+
+    color: #b6c76a;
+
+    text-shadow:
+        0 0 25px
+        rgba(182, 199, 106, 0.20);
+}
+
+
+/* =========================================
+   MAIN TITLE
+========================================= */
+
+.notfound-page h2 {
+    margin: 15px 0 0;
+
+    font-size: 38px;
+
+    line-height: 1.2;
+
+    font-weight: 800;
+
+    color: #ffffff;
+}
+
+
+/* =========================================
+   DESCRIPTION
+========================================= */
+
+.notfound-page p {
+    max-width: 600px;
+
+    margin: 20px 0 30px;
+
+    color: #bdbdbd;
+
+    font-size: 17px;
+
+    line-height: 1.7;
+}
+
+
+/* =========================================
+   HOME BUTTON
+========================================= */
+
+.notfound-page button {
+    min-width: 180px;
+
+    padding: 14px 35px;
+
+    border: none;
+
+    border-radius: 12px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #556b2f,
+            #788638
+        );
+
+    color: #ffffff;
+
+    font-size: 17px;
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition:
+        transform 0.3s ease,
+        background 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+
+/* =========================================
+   BUTTON HOVER
+========================================= */
+
+.notfound-page button:hover {
+    background:
+        linear-gradient(
+            135deg,
+            #788638,
+            #9aaa4b
+        );
+
+    transform:
+        translateY(-3px);
+
+    box-shadow:
+        0 8px 20px
+        rgba(120, 134, 56, 0.35);
+}
+
+
+/* =========================================
+   BUTTON ACTIVE
+========================================= */
+
+.notfound-page button:active {
+    transform: translateY(-1px);
+}
+
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 768px) {
+
+    .notfound-page {
+        padding: 25px;
+    }
+
+    .notfound-page h1 {
+        font-size: 100px;
+    }
+
+    .notfound-page h2 {
+        font-size: 32px;
+    }
+
+    .notfound-page p {
+        font-size: 16px;
+
+        max-width: 500px;
+    }
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 480px) {
+
+    .notfound-page {
+        padding: 20px;
+    }
+
+    .notfound-page h1 {
+        font-size: 78px;
+
+        letter-spacing: 2px;
+    }
+
+    .notfound-page h2 {
+        font-size: 27px;
+    }
+
+    .notfound-page p {
+        font-size: 15px;
+
+        line-height: 1.6;
+
+        margin:
+            15px 0 25px;
+    }
+
+    .notfound-page button {
+        width: 100%;
+
+        max-width: 220px;
+
+        padding: 13px 25px;
+
+        font-size: 16px;
+    }
+}

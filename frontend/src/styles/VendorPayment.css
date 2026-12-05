@@ -1,0 +1,561 @@
+/* =========================================================
+   EVORA - VENDOR PAYMENT PAGE
+   Theme: Black + Olive Green + White
+========================================================= */
+
+.vendor-payment-page {
+  min-height: 100vh;
+  background:
+    radial-gradient(
+      circle at 15% 10%,
+      rgba(120, 134, 56, 0.12),
+      transparent 30%
+    ),
+    radial-gradient(
+      circle at 85% 90%,
+      rgba(120, 134, 56, 0.08),
+      transparent 30%
+    ),
+    #0d0d0d;
+
+  padding: 90px 5%;
+  color: #ffffff;
+  box-sizing: border-box;
+}
+
+
+/* =========================================================
+   PAYMENT HEADER
+========================================================= */
+
+.payment-header {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.payment-header span {
+  display: inline-block;
+
+  color: #B6C76A;
+
+  font-size: 12px;
+  font-weight: 800;
+
+  letter-spacing: 3px;
+
+  margin-bottom: 8px;
+}
+
+.payment-header h1 {
+  font-size: 44px;
+  margin: 10px 0;
+
+  color: #ffffff;
+
+  font-weight: 800;
+}
+
+.payment-header p {
+  color: #BDBDBD;
+
+  font-size: 16px;
+
+  max-width: 600px;
+
+  margin: auto;
+
+  line-height: 1.6;
+}
+
+
+/* =========================================================
+   PAYMENT LAYOUT
+========================================================= */
+
+.payment-layout {
+  width: 100%;
+  max-width: 1100px;
+
+  margin: auto;
+
+  display: grid;
+
+  grid-template-columns: 0.9fr 1.1fr;
+
+  gap: 28px;
+}
+
+
+/* =========================================================
+   COMMON CARDS
+========================================================= */
+
+.payment-summary,
+.payment-card {
+  background:
+    linear-gradient(
+      145deg,
+      #171A12,
+      #11130d
+    );
+
+  padding: 35px;
+
+  border-radius: 24px;
+
+  border: 1px solid #39401F;
+
+  box-shadow:
+    0 20px 55px rgba(0, 0, 0, 0.45);
+
+  position: relative;
+
+  overflow: hidden;
+}
+
+
+/* Top olive line */
+
+.payment-summary::before,
+.payment-card::before {
+  content: "";
+
+  position: absolute;
+
+  top: 0;
+  left: 0;
+
+  width: 100%;
+  height: 3px;
+
+  background:
+    linear-gradient(
+      90deg,
+      #556B2F,
+      #9AAA4B,
+      #556B2F
+    );
+}
+
+
+/* =========================================================
+   CARD HEADINGS
+========================================================= */
+
+.payment-summary h2,
+.payment-card h2 {
+  margin-bottom: 25px;
+
+  color: #B6C76A;
+
+  font-size: 22px;
+
+  font-weight: 700;
+}
+
+
+/* =========================================================
+   SUMMARY ROW
+========================================================= */
+
+.summary-row {
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  gap: 20px;
+
+  padding: 17px 0;
+
+  border-bottom: 1px solid #30351f;
+}
+
+.summary-row span {
+  color: #999999;
+
+  font-size: 14px;
+}
+
+.summary-row strong {
+  color: #ffffff;
+
+  text-align: right;
+
+  font-size: 15px;
+}
+
+
+/* =========================================================
+   TOTAL
+========================================================= */
+
+.summary-total {
+  margin-top: 25px;
+
+  padding: 20px;
+
+  background:
+    linear-gradient(
+      135deg,
+      #1B2413,
+      #14180f
+    );
+
+  border: 1px solid #556B2F;
+
+  border-radius: 14px;
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+}
+
+.summary-total span {
+  color: #D0D0D0;
+
+  font-weight: 600;
+}
+
+.summary-total strong {
+  color: #B6C76A;
+
+  font-size: 23px;
+
+  font-weight: 800;
+}
+
+
+/* =========================================================
+   PAYMENT METHODS
+========================================================= */
+
+.payment-methods {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 13px;
+}
+
+.payment-option {
+  border: 1px solid #39401F;
+
+  border-radius: 14px;
+
+  padding: 17px;
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 14px;
+
+  cursor: pointer;
+
+  transition: all 0.3s ease;
+
+  background: #0F100C;
+}
+
+.payment-option:hover {
+  border-color: #788638;
+
+  background: #202417;
+
+  transform: translateX(3px);
+}
+
+.payment-option.active {
+  border-color: #9AAA4B;
+
+  background:
+    linear-gradient(
+      135deg,
+      #202417,
+      #171A12
+    );
+
+  box-shadow:
+    0 8px 20px rgba(120, 134, 56, 0.12);
+}
+
+.payment-option input {
+  accent-color: #9AAA4B;
+
+  width: 17px;
+  height: 17px;
+}
+
+.payment-option div {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 4px;
+}
+
+.payment-option div strong {
+  color: #ffffff;
+
+  font-size: 15px;
+}
+
+.payment-option span {
+  color: #999999;
+
+  font-size: 12px;
+}
+
+
+/* =========================================================
+   PAYMENT INPUT
+========================================================= */
+
+.payment-input {
+  margin-top: 22px;
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 8px;
+}
+
+.payment-input label {
+  font-size: 13px;
+
+  font-weight: 700;
+
+  color: #DDDDDD;
+}
+
+.payment-input input,
+.payment-input select {
+  width: 100%;
+
+  box-sizing: border-box;
+
+  padding: 14px 15px;
+
+  border: 1px solid #39401F;
+
+  border-radius: 11px;
+
+  outline: none;
+
+  font-size: 15px;
+
+  font-family: inherit;
+
+  background: #0F100C;
+
+  color: #ffffff;
+
+  transition: all 0.25s ease;
+}
+
+.payment-input input::placeholder {
+  color: #666666;
+}
+
+.payment-input input:hover,
+.payment-input select:hover {
+  border-color: #59672f;
+}
+
+.payment-input input:focus,
+.payment-input select:focus {
+  border-color: #9AAA4B;
+
+  background: #12150e;
+
+  box-shadow:
+    0 0 0 3px rgba(154, 170, 75, 0.10);
+}
+
+.payment-input select option {
+  background: #171A12;
+
+  color: #ffffff;
+}
+
+
+/* =========================================================
+   CARD SMALL FIELDS
+========================================================= */
+
+.card-small-fields {
+  display: grid;
+
+  grid-template-columns: 1fr 1fr;
+
+  gap: 15px;
+}
+
+
+/* =========================================================
+   SECURE PAYMENT
+========================================================= */
+
+.secure-payment {
+  margin-top: 25px;
+
+  padding: 14px;
+
+  background:
+    linear-gradient(
+      135deg,
+      #1B2413,
+      #151a0f
+    );
+
+  border: 1px solid #39401F;
+
+  color: #B6C76A;
+
+  border-radius: 11px;
+
+  text-align: center;
+
+  font-size: 13px;
+
+  font-weight: 600;
+
+  letter-spacing: 0.3px;
+}
+
+
+/* =========================================================
+   PAY BUTTON
+========================================================= */
+
+.pay-btn {
+  width: 100%;
+
+  margin-top: 20px;
+
+  padding: 16px;
+
+  border: none;
+
+  border-radius: 13px;
+
+  background:
+    linear-gradient(
+      135deg,
+      #556B2F,
+      #9AAA4B
+    );
+
+  color: #ffffff;
+
+  font-size: 17px;
+
+  font-weight: 800;
+
+  cursor: pointer;
+
+  transition: all 0.3s ease;
+
+  box-shadow:
+    0 10px 25px rgba(85, 107, 47, 0.25);
+}
+
+.pay-btn:hover {
+  transform: translateY(-3px);
+
+  background:
+    linear-gradient(
+      135deg,
+      #788638,
+      #A8B85B
+    );
+
+  box-shadow:
+    0 15px 35px rgba(120, 134, 56, 0.35);
+}
+
+.pay-btn:active {
+  transform: translateY(-1px);
+}
+
+.pay-btn:disabled {
+  opacity: 0.6;
+
+  cursor: not-allowed;
+
+  transform: none;
+
+  box-shadow: none;
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 800px) {
+
+  .vendor-payment-page {
+    padding: 70px 20px;
+  }
+
+  .payment-header {
+    margin-bottom: 35px;
+  }
+
+  .payment-header h1 {
+    font-size: 34px;
+  }
+
+  .payment-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .payment-summary,
+  .payment-card {
+    padding: 28px 22px;
+
+    border-radius: 20px;
+  }
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media (max-width: 500px) {
+
+  .vendor-payment-page {
+    padding: 55px 15px;
+  }
+
+  .payment-header h1 {
+    font-size: 29px;
+  }
+
+  .payment-header p {
+    font-size: 14px;
+  }
+
+  .card-small-fields {
+    grid-template-columns: 1fr;
+  }
+
+  .summary-row {
+    gap: 10px;
+  }
+
+  .summary-row strong {
+    font-size: 14px;
+  }
+
+  .summary-total strong {
+    font-size: 20px;
+  }
+}

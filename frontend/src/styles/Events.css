@@ -1,0 +1,513 @@
+/* =========================================
+   EVORA EVENT CATEGORY PAGE
+   BLACK + OLIVE GREEN + WHITE THEME
+========================================= */
+
+.event-category-page {
+    width: 90%;
+    max-width: 1400px;
+
+    margin: 120px auto 80px;
+
+    color: #ffffff;
+}
+
+
+/* =========================================
+   EVENTS SECTION
+========================================= */
+
+.events {
+    width: 100%;
+
+    margin: 80px auto;
+}
+
+.events h2 {
+    text-align: center;
+
+    color: #b6c76a;
+
+    font-size: 42px;
+
+    margin-bottom: 45px;
+
+    font-weight: 800;
+
+    letter-spacing: -0.5px;
+}
+
+
+/* =========================================
+   EVENT GRID
+========================================= */
+
+.event-container {
+    display: grid;
+
+    grid-template-columns:
+        repeat(auto-fit, minmax(320px, 1fr));
+
+    gap: 32px;
+}
+
+
+/* =========================================
+   EVENT LINK
+========================================= */
+
+.event-link {
+    text-decoration: none;
+
+    color: inherit;
+
+    display: block;
+}
+
+
+/* =========================================
+   EVENT CARD
+========================================= */
+
+.event-card {
+    position: relative;
+
+    background: #171a12;
+
+    border-radius: 22px;
+
+    overflow: hidden;
+
+    border: 1px solid #39401f;
+
+    box-shadow:
+        0 10px 30px rgba(0, 0, 0, 0.45);
+
+    transition:
+        transform 0.35s ease,
+        box-shadow 0.35s ease,
+        border-color 0.35s ease;
+}
+
+.event-card:hover {
+    transform: translateY(-10px);
+
+    border-color: #788638;
+
+    box-shadow:
+        0 20px 45px rgba(85, 107, 47, 0.28);
+}
+
+
+/* =========================================
+   EVENT IMAGE
+========================================= */
+
+.event-card img {
+    width: 100%;
+
+    height: 245px;
+
+    object-fit: cover;
+
+    display: block;
+
+    transition:
+        transform 0.5s ease;
+}
+
+.event-card:hover img {
+    transform: scale(1.06);
+}
+
+
+/* =========================================
+   RATING BADGE
+========================================= */
+
+.rating-badge {
+    position: absolute;
+
+    top: 16px;
+    left: 16px;
+
+    background:
+        rgba(255, 255, 255, 0.95);
+
+    padding: 7px 13px;
+
+    border-radius: 30px;
+
+    font-size: 14px;
+
+    font-weight: 700;
+
+    color: #556b2f;
+
+    box-shadow:
+        0 5px 15px rgba(0, 0, 0, 0.25);
+
+    backdrop-filter: blur(8px);
+
+    z-index: 2;
+}
+
+
+/* =========================================
+   WISHLIST ICON
+========================================= */
+
+.wishlist-icon {
+    position: absolute;
+
+    top: 16px;
+    right: 16px;
+
+    width: 44px;
+    height: 44px;
+
+    border-radius: 50%;
+
+    background:
+        rgba(255, 255, 255, 0.95);
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    color: #718238;
+
+    font-size: 19px;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 5px 15px rgba(0, 0, 0, 0.25);
+
+    transition:
+        transform 0.3s ease,
+        background 0.3s ease,
+        color 0.3s ease;
+
+    z-index: 3;
+}
+
+.wishlist-icon:hover {
+    transform: scale(1.1);
+
+    background: #718238;
+
+    color: #ffffff;
+}
+
+.wishlist-icon.active {
+    background: #718238;
+
+    color: #ffffff;
+}
+
+
+/* =========================================
+   EVENT INFO
+========================================= */
+
+.event-info {
+    padding: 24px;
+}
+
+
+/* =========================================
+   EVENT TITLE
+========================================= */
+
+.event-info h3 {
+    font-size: 23px;
+
+    color: #b6c76a;
+
+    margin: 0 0 9px;
+
+    font-weight: 750;
+}
+
+
+/* =========================================
+   EVENT DESCRIPTION
+========================================= */
+
+.event-info p {
+    color: #cccccc;
+
+    margin: 0 0 12px;
+
+    font-size: 16px;
+
+    line-height: 1.6;
+}
+
+
+/* =========================================
+   EVENT PRICE
+========================================= */
+
+.event-info h4 {
+    color: #d4df91;
+
+    font-size: 24px;
+
+    margin: 15px 0 18px;
+
+    font-weight: 750;
+}
+
+
+/* =========================================
+   EXPLORE BUTTON
+========================================= */
+
+.event-card button {
+    width: 100%;
+
+    padding: 14px;
+
+    border: none;
+
+    border-radius: 11px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #556b2f,
+            #718238
+        );
+
+    color: #ffffff;
+
+    font-size: 16px;
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition:
+        transform 0.3s ease,
+        background 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.event-card button:hover {
+    transform: translateY(-2px);
+
+    background:
+        linear-gradient(
+            135deg,
+            #718238,
+            #9aaa4b
+        );
+
+    box-shadow:
+        0 10px 22px
+        rgba(85, 107, 47, 0.35);
+}
+
+
+/* =========================================
+   EVENT STATUS
+========================================= */
+
+.event-status {
+    display: inline-block;
+
+    background: #556b2f;
+
+    color: #ffffff;
+
+    padding: 6px 13px;
+
+    border-radius: 20px;
+
+    font-size: 12px;
+
+    font-weight: 700;
+
+    margin-bottom: 12px;
+}
+
+
+/* =========================================
+   TICKETS / LIMITED SEATS
+========================================= */
+
+.tickets {
+    color: #ff8178;
+
+    font-weight: 700;
+
+    margin-top: 8px;
+
+    font-size: 14px;
+}
+
+
+/* =========================================
+   CARD HOVER EFFECT
+========================================= */
+
+.event-card::after {
+    content: "";
+
+    position: absolute;
+
+    left: 0;
+    right: 0;
+    bottom: 0;
+
+    height: 3px;
+
+    background:
+        linear-gradient(
+            90deg,
+            #556b2f,
+            #b6c76a,
+            #556b2f
+        );
+
+    transform: scaleX(0);
+
+    transform-origin: center;
+
+    transition: transform 0.35s ease;
+}
+
+.event-card:hover::after {
+    transform: scaleX(1);
+}
+
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 1000px) {
+
+    .event-category-page {
+        width: 92%;
+    }
+
+    .event-container {
+        grid-template-columns:
+            repeat(2, 1fr);
+
+        gap: 25px;
+    }
+
+    .events h2 {
+        font-size: 36px;
+    }
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 768px) {
+
+    .event-category-page {
+        width: 92%;
+
+        margin:
+            100px auto 60px;
+    }
+
+    .events {
+        margin: 60px auto;
+    }
+
+    .events h2 {
+        font-size: 32px;
+
+        margin-bottom: 30px;
+    }
+
+    .event-container {
+        grid-template-columns: 1fr;
+
+        gap: 25px;
+    }
+
+    .event-card img {
+        height: 220px;
+    }
+
+    .event-info {
+        padding: 20px;
+    }
+
+    .event-info h3 {
+        font-size: 21px;
+    }
+
+    .event-info p {
+        font-size: 15px;
+    }
+
+    .event-info h4 {
+        font-size: 22px;
+    }
+}
+
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 480px) {
+
+    .event-category-page {
+        width: 94%;
+
+        margin-top: 90px;
+    }
+
+    .events h2 {
+        font-size: 28px;
+    }
+
+    .event-card {
+        border-radius: 18px;
+    }
+
+    .event-card img {
+        height: 210px;
+    }
+
+    .rating-badge {
+        top: 12px;
+        left: 12px;
+
+        font-size: 12px;
+
+        padding: 6px 10px;
+    }
+
+    .wishlist-icon {
+        top: 12px;
+        right: 12px;
+
+        width: 40px;
+        height: 40px;
+    }
+
+    .event-info {
+        padding: 18px;
+    }
+
+    .event-card button {
+        padding: 13px;
+
+        font-size: 15px;
+    }
+}

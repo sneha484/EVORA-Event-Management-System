@@ -1,0 +1,523 @@
+/* =========================================
+   CONCERT DETAILS PAGE
+========================================= */
+
+.event-concert-details {
+    width: 100%;
+    min-height: 100vh;
+    background: #f5f7f2;
+    color: #20231c;
+    padding-top: 90px;
+}
+
+
+/* =========================================
+   HERO
+========================================= */
+
+.event-concert-hero {
+    position: relative;
+    width: 100%;
+    height: 520px;
+    overflow: hidden;
+    background: #10120e;
+}
+
+.event-concert-hero-image {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+.event-concert-overlay {
+    position: absolute;
+    inset: 0;
+
+    background: linear-gradient(
+        to top,
+        rgba(10, 12, 8, 0.88),
+        rgba(10, 12, 8, 0.38),
+        rgba(10, 12, 8, 0.08)
+    );
+}
+
+.event-concert-hero-content {
+    position: absolute;
+    left: 7%;
+    right: 7%;
+    bottom: 55px;
+
+    max-width: 750px;
+
+    color: #ffffff;
+    z-index: 2;
+}
+
+
+/* =========================================
+   RATING
+========================================= */
+
+.event-concert-hero-content .event-concert-rating {
+    display: inline-block;
+
+    background: rgba(255, 255, 255, 0.96);
+    color: #556b2f;
+
+    padding: 8px 15px;
+
+    border-radius: 30px;
+
+    font-size: 15px;
+    font-weight: 700;
+
+    margin-bottom: 15px;
+}
+
+
+/* =========================================
+   HERO TITLE
+========================================= */
+
+.event-concert-hero-content h1 {
+    margin: 0 0 12px;
+
+    font-size: 52px;
+    line-height: 1.1;
+
+    font-weight: 800;
+
+    color: #ffffff;
+}
+
+.event-concert-hero-content p {
+    margin: 0;
+
+    max-width: 650px;
+
+    font-size: 18px;
+    line-height: 1.6;
+
+    color: #eeeeee;
+}
+
+
+/* =========================================
+   PRICE
+========================================= */
+
+.event-concert-price {
+    display: inline-block;
+
+    font-size: 24px;
+    font-weight: 800;
+
+    color: #d6df9c;
+
+    margin-bottom: 12px;
+}
+
+
+/* =========================================
+   EVENT INFORMATION
+========================================= */
+
+.event-concert-info-grid {
+    width: 88%;
+    max-width: 1200px;
+
+    margin: -45px auto 50px;
+
+    position: relative;
+    z-index: 5;
+
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 20px;
+}
+
+.event-concert-info-card {
+    background: #ffffff;
+
+    border-radius: 18px;
+
+    padding: 25px;
+
+    display: flex;
+    align-items: center;
+
+    gap: 18px;
+
+    border: 1px solid #e1e4d9;
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.event-concert-info-card > span {
+    width: 50px;
+    height: 50px;
+
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background: #eef2e5;
+
+    color: #556b2f;
+
+    font-size: 24px;
+}
+
+.event-concert-info-card small {
+    display: block;
+
+    color: #777;
+
+    font-size: 12px;
+
+    text-transform: uppercase;
+
+    margin-bottom: 5px;
+}
+
+.event-concert-info-card strong {
+    display: block;
+
+    font-size: 17px;
+
+    color: #20231c;
+}
+
+
+/* =========================================
+   CONTENT GRID
+========================================= */
+
+.event-concert-content-grid {
+    width: 88%;
+    max-width: 1200px;
+
+    margin: 0 auto 70px;
+
+    display: grid;
+
+    grid-template-columns: 1.2fr 0.8fr;
+
+    gap: 30px;
+
+    align-items: start;
+}
+
+
+/* =========================================
+   INCLUDED SERVICES
+========================================= */
+
+.event-concert-services {
+    background: #ffffff;
+
+    border: 1px solid #e1e4d9;
+
+    border-radius: 22px;
+
+    padding: 35px;
+
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.07);
+}
+
+.event-concert-services h2 {
+    margin: 0 0 10px;
+
+    font-size: 30px;
+
+    color: #20231c;
+}
+
+.event-concert-subtitle {
+    color: #666;
+
+    font-size: 16px;
+
+    margin-bottom: 25px;
+}
+
+.event-concert-services ul {
+    list-style: none;
+
+    padding: 0;
+    margin: 0;
+}
+
+.event-concert-services li {
+    display: flex;
+    align-items: center;
+
+    gap: 12px;
+
+    padding: 13px 0;
+
+    border-bottom: 1px solid #eeeeee;
+
+    font-size: 16px;
+
+    color: #444;
+}
+
+.event-concert-services li:last-child {
+    border-bottom: none;
+}
+
+.event-concert-services li span {
+    color: #556b2f;
+
+    font-size: 18px;
+
+    font-weight: 800;
+}
+
+
+/* =========================================
+   TICKET CARD
+========================================= */
+
+.event-concert-ticket-card {
+    background: #ffffff;
+
+    border: 1px solid #e1e4d9;
+
+    border-radius: 22px;
+
+    padding: 30px;
+
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+
+    position: sticky;
+
+    top: 110px;
+}
+
+.ticket-heading {
+    display: flex;
+
+    gap: 15px;
+
+    align-items: center;
+
+    margin-bottom: 25px;
+}
+
+.ticket-heading > span {
+    width: 50px;
+    height: 50px;
+
+    border-radius: 50%;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    background: #eef2e5;
+
+    color: #556b2f;
+
+    font-size: 24px;
+}
+
+.ticket-heading h2 {
+    margin: 0 0 5px;
+
+    font-size: 24px;
+
+    color: #20231c;
+}
+
+.ticket-heading p {
+    margin: 0;
+
+    color: #777;
+
+    font-size: 14px;
+}
+
+
+/* =========================================
+   TICKETS
+========================================= */
+
+.event-ticket-list {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 12px;
+
+    margin-bottom: 25px;
+}
+
+.event-ticket-item {
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    padding: 16px;
+
+    border-radius: 12px;
+
+    background: #f7f8f3;
+
+    border: 1px solid #e1e4d9;
+}
+
+.event-ticket-item span {
+    font-size: 15px;
+
+    font-weight: 600;
+
+    color: #333;
+}
+
+.event-ticket-item strong {
+    color: #556b2f;
+
+    font-size: 14px;
+}
+
+
+/* =========================================
+   BOOK BUTTON
+========================================= */
+
+.event-concert-book-btn {
+    width: 100%;
+
+    height: 52px;
+
+    border: none;
+
+    border-radius: 12px;
+
+    background: linear-gradient(
+        135deg,
+        #556b2f,
+        #718238
+    );
+
+    color: #ffffff;
+
+    font-size: 17px;
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition: 0.3s ease;
+}
+
+.event-concert-book-btn:hover {
+    transform: translateY(-2px);
+
+    background: linear-gradient(
+        135deg,
+        #718238,
+        #8a963f
+    );
+
+    box-shadow: 0 8px 20px rgba(85, 107, 47, 0.25);
+}
+
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 900px) {
+
+    .event-concert-hero {
+        height: 450px;
+    }
+
+    .event-concert-hero-content {
+        left: 5%;
+        right: 5%;
+    }
+
+    .event-concert-hero-content h1 {
+        font-size: 40px;
+    }
+
+    .event-concert-info-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .event-concert-content-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .event-concert-ticket-card {
+        position: static;
+    }
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+
+    .event-concert-details {
+        padding-top: 75px;
+    }
+
+    .event-concert-hero {
+        height: 430px;
+    }
+
+    .event-concert-hero-content {
+        left: 20px;
+        right: 20px;
+
+        bottom: 35px;
+    }
+
+    .event-concert-hero-content h1 {
+        font-size: 32px;
+    }
+
+    .event-concert-hero-content p {
+        font-size: 15px;
+    }
+
+    .event-concert-price {
+        font-size: 20px;
+    }
+
+    .event-concert-info-grid {
+        width: 92%;
+
+        margin-top: -25px;
+    }
+
+    .event-concert-content-grid {
+        width: 92%;
+    }
+
+    .event-concert-services,
+    .event-concert-ticket-card {
+        padding: 22px;
+    }
+
+    .event-concert-services h2 {
+        font-size: 25px;
+    }
+}

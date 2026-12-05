@@ -1,0 +1,139 @@
+.login-page {
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: linear-gradient(
+        135deg,
+        #151812,
+        #556b2f,
+        #718238
+    );
+}
+
+
+/* LOGIN CARD */
+
+.login-card {
+    width: 400px;
+
+    background: #ffffff;
+
+    padding: 40px;
+
+    border-radius: 20px;
+
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.25);
+}
+
+
+/* HEADING */
+
+.login-card h1 {
+    text-align: center;
+
+    color: #556b2f;
+
+    margin-bottom: 10px;
+}
+
+
+/* DESCRIPTION */
+
+.login-card p {
+    text-align: center;
+
+    color: #666;
+
+    margin-bottom: 25px;
+}
+
+
+/* INPUT */
+
+.login-card input {
+    width: 100%;
+
+    padding: 15px;
+
+    margin-bottom: 18px;
+
+    border: none;
+
+    outline: none;
+
+    border-radius: 12px;
+
+    background: #eef2e5;
+
+    font-size: 16px;
+
+    box-sizing: border-box;
+}
+
+
+/* INPUT FOCUS */
+
+.login-card input:focus {
+    border: 2px solid #556b2f;
+
+    background: white;
+}
+
+
+/* LOGIN BUTTON */
+
+.login-card button {
+    width: 100%;
+
+    padding: 15px;
+
+    border: none;
+
+    border-radius: 12px;
+
+    background: linear-gradient(
+        45deg,
+        #556b2f,
+        #718238
+    );
+
+    color: white;
+
+    font-size: 17px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+
+/* BUTTON HOVER */
+
+.login-card button:hover {
+    transform: translateY(-2px);
+
+    box-shadow: 0 10px 20px rgba(85, 107, 47, 0.35);
+}
+
+
+/* SIGN UP TEXT */
+
+.login-card span {
+    display: block;
+
+    text-align: center;
+
+    margin-top: 20px;
+}
+
+
+/* SIGN UP */
+
+.login-card b {
+    color: #556b2f;
+
+    cursor: pointer;
+}

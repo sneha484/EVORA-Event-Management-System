@@ -1,0 +1,95 @@
+:root {
+    /* =====================================================
+       EVORA COLOR THEME
+       White + Olive Green
+    ===================================================== */
+
+    /* ===== PRIMARY COLORS ===== */
+
+    --primary: #5B742E;
+
+    --primary-light: #758F3C;
+
+    --primary-lighter: #A6BA5C;
+
+    --primary-dark: #42551F;
+
+
+    /* ===== BACKGROUND COLORS ===== */
+
+    --background: #F7F8F3;
+
+    --surface: #FFFFFF;
+
+    --surface-light: #FAFBF7;
+
+    --surface-olive: #EEF2E3;
+
+
+    /* ===== TEXT COLORS ===== */
+
+    --text: #1F231B;
+
+    --text-light: #666B5C;
+
+    --text-muted: #888C80;
+
+    --text-white: #FFFFFF;
+
+
+    /* ===== BORDER COLORS ===== */
+
+    --border: #DEE5C7;
+
+    --border-light: #E5E8DB;
+
+
+    /* ===== STATUS COLORS ===== */
+
+    --success: #55702B;
+
+    --danger: #E5484D;
+
+
+    /* ===== SHADOWS ===== */
+
+    --shadow: rgba(70, 80, 40, 0.08);
+
+    --shadow-medium: rgba(70, 80, 40, 0.12);
+
+    --shadow-dark: rgba(70, 80, 40, 0.18);
+
+    --primary-shadow: rgba(104, 117, 47, 0.22);
+
+
+    /* =====================================================
+       GRADIENTS
+    ===================================================== */
+
+    --primary-gradient: linear-gradient(
+        135deg,
+        var(--primary),
+        var(--primary-lighter)
+    );
+
+    --primary-gradient-hover: linear-gradient(
+        135deg,
+        var(--primary-light),
+        #A8B85B
+    );
+
+    --light-gradient: linear-gradient(
+        135deg,
+        #FFFFFF,
+        #F1F3E7
+    );
+
+
+    /* ===== CARD EFFECT ===== */
+
+    --card-shadow:
+        0 10px 30px var(--shadow);
+
+    --card-shadow-hover:
+        0 18px 40px rgba(120, 134, 56, 0.15);
+}

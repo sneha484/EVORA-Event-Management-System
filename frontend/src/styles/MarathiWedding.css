@@ -1,0 +1,391 @@
+/* =========================================
+   EVORA MARATHI EVENT PACKAGES PAGE
+   BLACK + OLIVE GREEN + WHITE THEME
+========================================= */
+
+.marathi-page {
+    width: 90%;
+    max-width: 1300px;
+
+    margin: 150px auto 80px;
+
+    text-align: center;
+
+    color: #ffffff;
+}
+
+
+/* =========================================
+   PAGE HEADING
+========================================= */
+
+.marathi-page h1 {
+    font-size: 50px;
+
+    font-weight: 800;
+
+    color: #b6c76a;
+
+    margin: 0 0 15px;
+
+    letter-spacing: 0.5px;
+}
+
+
+/* =========================================
+   PAGE DESCRIPTION
+========================================= */
+
+.marathi-page > p {
+    color: #bdbdbd;
+
+    margin: 0 auto 50px;
+
+    font-size: 18px;
+
+    line-height: 1.7;
+
+    max-width: 750px;
+}
+
+
+/* =========================================
+   PACKAGE GRID
+========================================= */
+
+.package-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(
+            auto-fit,
+            minmax(320px, 1fr)
+        );
+
+    gap: 30px;
+}
+
+
+/* =========================================
+   PACKAGE CARD
+========================================= */
+
+.package-card {
+    background:
+        linear-gradient(
+            145deg,
+            #171a12,
+            #202518
+        );
+
+    padding: 35px;
+
+    border-radius: 25px;
+
+    border: 1px solid #39401f;
+
+    box-shadow:
+        0 12px 30px
+        rgba(0, 0, 0, 0.45);
+
+    transition:
+        transform 0.35s ease,
+        border-color 0.35s ease,
+        box-shadow 0.35s ease;
+
+    color: #ffffff;
+
+    overflow: hidden;
+}
+
+
+/* =========================================
+   CARD HOVER
+========================================= */
+
+.package-card:hover {
+    transform: translateY(-10px);
+
+    border-color: #788638;
+
+    box-shadow:
+        0 18px 40px
+        rgba(120, 134, 56, 0.25);
+}
+
+
+/* =========================================
+   PACKAGE IMAGE
+========================================= */
+
+.package-image {
+    width: 100%;
+
+    height: 220px;
+
+    object-fit: cover;
+
+    display: block;
+
+    border-radius: 15px;
+
+    margin-bottom: 20px;
+
+    transition:
+        transform 0.4s ease;
+}
+
+.package-card:hover .package-image {
+    transform: scale(1.03);
+}
+
+
+/* =========================================
+   PACKAGE TITLE
+========================================= */
+
+.package-card h2 {
+    font-size: 30px;
+
+    color: #ffffff;
+
+    margin: 0 0 15px;
+
+    font-weight: 800;
+}
+
+
+/* =========================================
+   PACKAGE PRICE
+========================================= */
+
+.package-card h3 {
+    font-size: 36px;
+
+    color: #b6c76a;
+
+    margin: 0 0 25px;
+
+    font-weight: 800;
+}
+
+
+/* =========================================
+   PACKAGE DESCRIPTION
+========================================= */
+
+.package-card p {
+    margin: 15px 0;
+
+    font-size: 18px;
+
+    line-height: 1.6;
+
+    color: #cccccc;
+}
+
+
+/* =========================================
+   PACKAGE BUTTON
+========================================= */
+
+.package-card button {
+    margin-top: 25px;
+
+    width: 100%;
+
+    padding: 16px;
+
+    border: none;
+
+    border-radius: 12px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #556b2f,
+            #718238
+        );
+
+    color: #ffffff;
+
+    font-size: 18px;
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition:
+        transform 0.3s ease,
+        background 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+
+/* =========================================
+   BUTTON HOVER
+========================================= */
+
+.package-card button:hover {
+    background:
+        linear-gradient(
+            135deg,
+            #718238,
+            #9aaa4b
+        );
+
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 8px 20px
+        rgba(120, 134, 56, 0.30);
+}
+
+
+/* =========================================
+   BUTTON ACTIVE
+========================================= */
+
+.package-card button:active {
+    transform: translateY(-1px);
+}
+
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 900px) {
+
+    .marathi-page {
+        width: 92%;
+
+        margin:
+            120px auto 60px;
+    }
+
+    .marathi-page h1 {
+        font-size: 40px;
+    }
+
+    .marathi-page > p {
+        font-size: 16px;
+
+        margin-bottom: 40px;
+    }
+
+    .package-grid {
+        grid-template-columns:
+            repeat(
+                2,
+                minmax(280px, 1fr)
+            );
+
+        gap: 25px;
+    }
+
+    .package-card {
+        padding: 28px;
+    }
+
+    .package-card h2 {
+        font-size: 26px;
+    }
+
+    .package-card h3 {
+        font-size: 32px;
+    }
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 650px) {
+
+    .marathi-page {
+        width: 92%;
+
+        margin:
+            100px auto 50px;
+    }
+
+    .marathi-page h1 {
+        font-size: 34px;
+
+        line-height: 1.2;
+    }
+
+    .marathi-page > p {
+        font-size: 15px;
+
+        line-height: 1.6;
+
+        margin-bottom: 35px;
+    }
+
+    .package-grid {
+        grid-template-columns: 1fr;
+
+        gap: 20px;
+    }
+
+    .package-card {
+        padding: 25px;
+
+        border-radius: 20px;
+    }
+
+    .package-image {
+        height: 200px;
+
+        border-radius: 13px;
+    }
+
+    .package-card h2 {
+        font-size: 25px;
+    }
+
+    .package-card h3 {
+        font-size: 30px;
+    }
+
+    .package-card p {
+        font-size: 16px;
+    }
+
+    .package-card button {
+        padding: 14px;
+
+        font-size: 16px;
+    }
+}
+
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 400px) {
+
+    .marathi-page h1 {
+        font-size: 30px;
+    }
+
+    .package-card {
+        padding: 20px;
+    }
+
+    .package-image {
+        height: 180px;
+    }
+
+    .package-card h2 {
+        font-size: 23px;
+    }
+
+    .package-card h3 {
+        font-size: 28px;
+    }
+}

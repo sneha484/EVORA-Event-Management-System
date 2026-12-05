@@ -1,0 +1,21 @@
+EVORA BACKEND - SIMPLEST METHOD
+
+Before first use, install Python 3.10 or newer.
+During Python installation, tick: Add Python to PATH.
+
+1. Right-click the ZIP file and click Extract All.
+2. Open the extracted Evora folder.
+3. Double-click: 00_RUN_ME.bat
+4. Wait until it says: Starting development server at http://127.0.0.1:8000/
+5. Open Chrome and type: http://127.0.0.1:8000/
+
+IMPORTANT:
+- Keep the black window open while using Evora.
+- Do NOT use Live Server or Live Preview for this Django backend.
+- Do NOT run files while the ZIP is still open. Extract first.
+
+VS CODE (OPTIONAL):
+Double-click OPEN_IN_VS_CODE.bat to open the exact correct folder in VS Code.
+Then you can press Ctrl + Shift + B to run it.
+
+For sample data, run CREATE_DEMO_DATA.bat after the backend has started once.

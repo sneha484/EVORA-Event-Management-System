@@ -1,0 +1,196 @@
+/* ==============================
+   EVORA BOOKING PAGE
+   ============================== */
+
+.booking-page {
+    min-height: 100vh;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    background: #f5f7f2;
+
+    padding: 110px 20px 60px;
+
+    color: #222222;
+}
+
+
+/* ==============================
+   BOOKING CARD
+   ============================== */
+
+.booking-card {
+    width: 480px;
+
+    max-width: 100%;
+
+    background: #ffffff;
+
+    padding: 40px;
+
+    border-radius: 25px;
+
+    box-shadow:
+        0 15px 40px rgba(0, 0, 0, 0.12);
+
+    border: 1px solid #dfe5d5;
+}
+
+
+/* ==============================
+   HEADING
+   ============================== */
+
+.booking-card h1 {
+    text-align: center;
+
+    color: #556b2f;
+
+    margin-bottom: 10px;
+
+    font-size: 32px;
+
+    font-weight: 700;
+}
+
+
+/* ==============================
+   DESCRIPTION
+   ============================== */
+
+.booking-card p {
+    text-align: center;
+
+    color: #555555;
+
+    margin-bottom: 30px;
+
+    font-size: 15px;
+
+    line-height: 1.5;
+}
+
+
+/* ==============================
+   INPUTS
+   ============================== */
+
+.booking-card input {
+    width: 100%;
+
+    padding: 15px;
+
+    margin-bottom: 20px;
+
+    border: 1px solid #d5d9cf;
+
+    border-radius: 12px;
+
+    outline: none;
+
+    font-size: 16px;
+
+    box-sizing: border-box;
+
+    background: #ffffff;
+
+    color: #222222;
+
+    transition: all 0.3s ease;
+}
+
+
+/* PLACEHOLDER */
+
+.booking-card input::placeholder {
+    color: #888888;
+}
+
+
+/* INPUT FOCUS */
+
+.booking-card input:focus {
+    border-color: #556b2f;
+
+    box-shadow:
+        0 0 0 3px rgba(85, 107, 47, 0.10);
+}
+
+
+/* ==============================
+   BOOKING BUTTON
+   ============================== */
+
+.booking-card button {
+    width: 100%;
+
+    padding: 15px;
+
+    border: none;
+
+    border-radius: 12px;
+
+    background: #556b2f;
+
+    color: #ffffff;
+
+    font-size: 18px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: all 0.3s ease;
+}
+
+
+.booking-card button:hover {
+    background: #465a25;
+
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 8px 20px rgba(85, 107, 47, 0.25);
+}
+
+
+/* ==============================
+   MOBILE
+   ============================== */
+
+@media (max-width: 600px) {
+
+    .booking-page {
+        padding: 95px 15px 40px;
+    }
+
+    .booking-card {
+        padding: 25px 20px;
+
+        border-radius: 20px;
+    }
+
+    .booking-card h1 {
+        font-size: 27px;
+    }
+
+    .booking-card p {
+        font-size: 14px;
+    }
+
+    .booking-card input {
+        padding: 13px;
+
+        font-size: 15px;
+    }
+
+    .booking-card button {
+        padding: 14px;
+
+        font-size: 16px;
+    }
+}

@@ -1,0 +1,242 @@
+/* ==============================
+   EVORA BIRTHDAY DETAILS PAGE
+   ============================== */
+
+.birthday-details-page {
+    width: 90%;
+    max-width: 1400px;
+
+    margin: 120px auto 70px;
+
+    color: #222222;
+}
+
+
+/* ==============================
+   PAGE HEADING
+   ============================== */
+
+.birthday-details-page h1 {
+    text-align: center;
+
+    color: #556b2f;
+
+    font-size: 45px;
+
+    font-weight: 700;
+
+    margin-bottom: 10px;
+}
+
+
+.birthday-details-page > p {
+    text-align: center;
+
+    color: #555555;
+
+    margin: 15px 0 40px;
+
+    font-size: 17px;
+
+    line-height: 1.6;
+}
+
+
+/* ==============================
+   MAIN DETAILS BOX
+   ============================== */
+
+.birthday-box {
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 40px;
+
+    align-items: start;
+}
+
+
+/* ==============================
+   EVENT IMAGE
+   ============================== */
+
+.birthday-box img {
+    width: 100%;
+
+    height: 500px;
+
+    object-fit: cover;
+
+    border-radius: 20px;
+
+    box-shadow:
+        0 10px 30px rgba(0, 0, 0, 0.15);
+
+    display: block;
+}
+
+
+/* ==============================
+   DETAILS CONTENT
+   ============================== */
+
+.birthday-content {
+    background: #ffffff;
+
+    padding: 35px;
+
+    border-radius: 20px;
+
+    box-shadow:
+        0 10px 30px rgba(0, 0, 0, 0.10);
+
+    border: 1px solid #dfe5d5;
+
+    color: #222222;
+}
+
+
+/* ==============================
+   PRICE / MAIN SUBHEADING
+   ============================== */
+
+.birthday-content h3 {
+    color: #556b2f;
+
+    margin: 15px 0;
+
+    font-size: 27px;
+
+    font-weight: 700;
+}
+
+
+/* ==============================
+   SECTION HEADINGS
+   ============================== */
+
+.birthday-content h4 {
+    margin-top: 25px;
+
+    color: #465a25;
+
+    font-size: 19px;
+
+    font-weight: 600;
+}
+
+
+/* ==============================
+   LIST
+   ============================== */
+
+.birthday-content ul {
+    padding-left: 20px;
+
+    margin-top: 10px;
+}
+
+
+.birthday-content li {
+    margin: 10px 0;
+
+    color: #555555;
+
+    font-size: 16px;
+
+    line-height: 1.5;
+}
+
+
+/* ==============================
+   BOOKING BUTTON
+   ============================== */
+
+.birthday-content button {
+    width: 100%;
+
+    margin-top: 30px;
+
+    padding: 16px;
+
+    border: none;
+
+    border-radius: 12px;
+
+    background: #556b2f;
+
+    color: #ffffff;
+
+    font-size: 18px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: all 0.3s ease;
+}
+
+
+.birthday-content button:hover {
+    background: #465a25;
+
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 8px 20px rgba(85, 107, 47, 0.25);
+}
+
+
+/* ==============================
+   MOBILE
+   ============================== */
+
+@media (max-width: 900px) {
+
+    .birthday-details-page {
+        width: 92%;
+
+        margin: 95px auto 50px;
+    }
+
+    .birthday-details-page h1 {
+        font-size: 34px;
+    }
+
+    .birthday-details-page > p {
+        font-size: 15px;
+
+        margin-bottom: 30px;
+    }
+
+    .birthday-box {
+        grid-template-columns: 1fr;
+
+        gap: 25px;
+    }
+
+    .birthday-box img {
+        height: 320px;
+    }
+
+    .birthday-content {
+        padding: 25px;
+    }
+
+    .birthday-content h3 {
+        font-size: 24px;
+    }
+
+    .birthday-content h4 {
+        font-size: 18px;
+    }
+
+    .birthday-content li {
+        font-size: 15px;
+    }
+
+    .birthday-content button {
+        font-size: 16px;
+    }
+}

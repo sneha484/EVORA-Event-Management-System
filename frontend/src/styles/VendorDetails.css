@@ -1,0 +1,485 @@
+/* =========================================================
+   EVORA VENDOR DETAILS PAGE
+   Theme: White + Olive Green + Black
+========================================================= */
+
+.vendor-details-page {
+  min-height: 100vh;
+
+  background: #f5f6f1;
+
+  padding: 90px 6%;
+
+  color: #20231c;
+}
+
+/* =========================================================
+   MAIN VENDOR CARD
+========================================================= */
+
+.vendor-details-card {
+  max-width: 1200px;
+
+  margin: auto;
+
+  background: #ffffff;
+
+  border: 1px solid #e5e8db;
+
+  border-radius: 28px;
+
+  overflow: hidden;
+
+  display: grid;
+
+  grid-template-columns: 1fr 1fr;
+
+  box-shadow: 0 20px 55px rgba(32, 35, 28, 0.10);
+}
+
+/* =========================================================
+   IMAGE
+========================================================= */
+
+.vendor-image-section img {
+  width: 100%;
+
+  height: 100%;
+
+  min-height: 500px;
+
+  object-fit: cover;
+}
+
+/* =========================================================
+   MAIN INFO
+========================================================= */
+
+.vendor-main-info {
+  padding: 50px;
+}
+
+.vendor-verified {
+  display: inline-flex;
+
+  align-items: center;
+
+  gap: 7px;
+
+  color: #556b2f;
+
+  font-weight: 700;
+
+  font-size: 14px;
+}
+
+.vendor-main-info h1 {
+  font-size: 42px;
+
+  color: #20231c;
+
+  margin: 18px 0 8px;
+
+  font-weight: 800;
+}
+
+.vendor-main-info h3 {
+  color: #718238;
+
+  font-size: 20px;
+
+  margin-bottom: 18px;
+}
+
+.vendor-location {
+  color: #666666;
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 8px;
+}
+
+/* =========================================================
+   RATING
+========================================================= */
+
+.vendor-rating {
+  display: flex;
+
+  gap: 18px;
+
+  margin: 25px 0;
+}
+
+.vendor-rating span:first-child {
+  color: #556b2f;
+
+  font-weight: 700;
+}
+
+.vendor-rating span:last-child {
+  color: #888888;
+}
+
+/* =========================================================
+   INFO ROW
+========================================================= */
+
+.vendor-info-row {
+  display: flex;
+
+  gap: 45px;
+
+  padding: 25px 0;
+
+  border-top: 1px solid #e5e8db;
+
+  border-bottom: 1px solid #e5e8db;
+}
+
+.vendor-info-row div {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 5px;
+}
+
+.vendor-info-row svg {
+  color: #556b2f;
+
+  font-size: 22px;
+
+  margin-bottom: 5px;
+}
+
+.vendor-info-row strong {
+  color: #20231c;
+}
+
+.vendor-info-row span {
+  color: #888888;
+
+  font-size: 13px;
+}
+
+/* =========================================================
+   PRICE
+========================================================= */
+
+.vendor-price {
+  margin: 28px 0;
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 7px;
+}
+
+.vendor-price span {
+  color: #888888;
+
+  font-size: 14px;
+}
+
+.vendor-price strong {
+  color: #556b2f;
+
+  font-size: 28px;
+}
+
+/* =========================================================
+   BOOK VENDOR BUTTON
+========================================================= */
+
+.book-vendor-btn {
+  width: 100%;
+
+  padding: 16px;
+
+  border: none;
+
+  border-radius: 12px;
+
+  background: linear-gradient(
+    135deg,
+    #556b2f,
+    #718238
+  );
+
+  color: #ffffff;
+
+  font-size: 17px;
+
+  font-weight: 700;
+
+  cursor: pointer;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  gap: 10px;
+
+  transition: 0.3s;
+
+  box-shadow:
+    0 8px 20px rgba(85, 107, 47, 0.20);
+}
+
+.book-vendor-btn:hover {
+  transform: translateY(-3px);
+
+  background: linear-gradient(
+    135deg,
+    #718238,
+    #8a963f
+  );
+
+  box-shadow:
+    0 12px 30px rgba(85, 107, 47, 0.30);
+}
+
+/* =========================================================
+   DESCRIPTION & SERVICES
+========================================================= */
+
+.vendor-description,
+.vendor-services {
+  max-width: 1200px;
+
+  margin: 45px auto 0;
+
+  background: #ffffff;
+
+  border: 1px solid #e5e8db;
+
+  padding: 40px;
+
+  border-radius: 24px;
+
+  box-shadow:
+    0 10px 35px rgba(32, 35, 28, 0.07);
+}
+
+.vendor-description h2,
+.vendor-services h2 {
+  color: #20231c;
+
+  margin-bottom: 15px;
+
+  font-size: 25px;
+}
+
+.vendor-description h2::before,
+.vendor-services h2::before {
+  content: "";
+
+  display: inline-block;
+
+  width: 5px;
+
+  height: 25px;
+
+  background: #556b2f;
+
+  border-radius: 5px;
+
+  margin-right: 10px;
+
+  vertical-align: middle;
+}
+
+.vendor-description p {
+  color: #666666;
+
+  line-height: 1.8;
+}
+
+/* =========================================================
+   SERVICE GRID
+========================================================= */
+
+.vendor-service-grid {
+  display: grid;
+
+  grid-template-columns: repeat(3, 1fr);
+
+  gap: 18px;
+}
+
+.vendor-service-item {
+  padding: 18px;
+
+  background: #f7f8f1;
+
+  border: 1px solid #e5e8db;
+
+  border-radius: 12px;
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 12px;
+
+  color: #44483c;
+
+  transition: 0.3s;
+}
+
+.vendor-service-item:hover {
+  border-color: #718238;
+
+  background: #eef1df;
+
+  transform: translateY(-3px);
+
+  box-shadow:
+    0 8px 20px rgba(85, 107, 47, 0.10);
+}
+
+.vendor-service-item svg {
+  color: #556b2f;
+}
+
+/* =========================================================
+   BACK BUTTON
+========================================================= */
+
+.vendor-back-btn {
+  display: block;
+
+  margin: 40px auto 0;
+
+  padding: 12px 28px;
+
+  border: 1px solid #556b2f;
+
+  border-radius: 25px;
+
+  background: #ffffff;
+
+  color: #556b2f;
+
+  cursor: pointer;
+
+  font-weight: 700;
+
+  transition: 0.3s;
+}
+
+.vendor-back-btn:hover {
+  background: #556b2f;
+
+  color: #ffffff;
+
+  transform: translateY(-2px);
+
+  box-shadow:
+    0 8px 20px rgba(85, 107, 47, 0.20);
+}
+
+/* =========================================================
+   NOT FOUND
+========================================================= */
+
+.vendor-not-found {
+  text-align: center;
+
+  padding: 100px 20px;
+
+  color: #20231c;
+}
+
+.vendor-not-found h2 {
+  color: #20231c;
+}
+
+.vendor-not-found p {
+  color: #666666;
+}
+
+.vendor-not-found button {
+  padding: 12px 25px;
+
+  border: none;
+
+  border-radius: 25px;
+
+  background: #556b2f;
+
+  color: #ffffff;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+.vendor-not-found button:hover {
+  background: #718238;
+
+  transform: translateY(-2px);
+
+  box-shadow:
+    0 8px 20px rgba(85, 107, 47, 0.20);
+}
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media (max-width: 900px) {
+
+  .vendor-details-card {
+    grid-template-columns: 1fr;
+  }
+
+  .vendor-image-section img {
+    min-height: 350px;
+  }
+
+  .vendor-main-info h1 {
+    font-size: 34px;
+  }
+
+  .vendor-service-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+
+  .vendor-details-page {
+    padding: 40px 4%;
+  }
+
+  .vendor-main-info {
+    padding: 30px;
+  }
+
+  .vendor-main-info h1 {
+    font-size: 30px;
+  }
+
+  .vendor-service-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .vendor-info-row {
+    gap: 25px;
+
+    flex-wrap: wrap;
+  }
+
+  .vendor-description,
+  .vendor-services {
+    padding: 25px;
+  }
+
+}

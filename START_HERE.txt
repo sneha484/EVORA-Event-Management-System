@@ -1,0 +1,22 @@
+EVORA — FRONTEND + BACKEND CONNECTED
+
+1. Extract the whole folder.
+2. Open the EVORA_NEW_FRONTEND_CONNECTED folder in VS Code.
+3. Open the VS Code terminal using Ctrl + `.
+4. Type: .\RUN_EVORA.bat
+5. Keep both opened black windows running.
+6. Open http://127.0.0.1:5173 in Chrome.
+
+The first run installs packages automatically.
+Required on the computer: Python 3.10+ and Node.js LTS.
+
+What is connected to Django and saved in SQLite:
+- User signup, secure login and profile
+- Event bookings and payments
+- Vendor booking and vendor payment
+- AI decoration saved suggestions and AI assistant chat
+- Contact messages and notifications
+
+Demo login after setup:
+Email: customer@evora.demo
+Password: DemoPass123

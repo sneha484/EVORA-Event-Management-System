@@ -1,0 +1,162 @@
+/* =========================================================
+   EVORA STATS PAGE
+   Theme: White + Olive Green
+========================================================= */
+
+.stats {
+    width: 90%;
+
+    max-width: 1400px;
+
+    margin: 100px auto;
+
+    color: #20241b;
+}
+
+
+/* ================= STATS GRID ================= */
+
+.stats-container {
+    display: grid;
+
+    grid-template-columns:
+        repeat(auto-fit, minmax(230px, 1fr));
+
+    gap: 30px;
+}
+
+
+/* ================= STAT CARD ================= */
+
+.stat-card {
+    background: #ffffff;
+
+    color: #20241b;
+
+    text-align: center;
+
+    padding: 40px 20px;
+
+    border-radius: 22px;
+
+    border: 1px solid #dfe4c9;
+
+    transition: 0.35s;
+
+    box-shadow:
+        0 10px 30px rgba(70, 80, 40, 0.08);
+}
+
+
+/* ================= HOVER ================= */
+
+.stat-card:hover {
+    transform: translateY(-8px);
+
+    border-color: #788638;
+
+    background: #ffffff;
+
+    box-shadow:
+        0 18px 40px rgba(120, 134, 56, 0.16);
+}
+
+
+/* ================= ICON ================= */
+
+.stat-icon {
+    width: 75px;
+    height: 75px;
+
+    margin: 0 auto 20px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 20px;
+
+    font-size: 38px;
+
+    color: #68752f;
+
+    background: #eef1e4;
+
+    border: 1px solid #dfe4c9;
+
+    transition: 0.35s;
+}
+
+
+/* ICON HOVER */
+
+.stat-card:hover .stat-icon {
+    background:
+        linear-gradient(
+            135deg,
+            #68752f,
+            #9aaa4b
+        );
+
+    color: #ffffff;
+
+    transform: scale(1.06);
+}
+
+
+/* ================= NUMBER ================= */
+
+.stat-card h2 {
+    font-size: 42px;
+
+    margin-bottom: 10px;
+
+    font-weight: 800;
+
+    color: #20241b;
+}
+
+
+/* ================= LABEL ================= */
+
+.stat-card p {
+    font-size: 18px;
+
+    color: #666b5c;
+
+    margin: 0;
+
+    line-height: 1.5;
+}
+
+
+/* ================= MOBILE ================= */
+
+@media (max-width: 600px) {
+
+    .stats {
+        width: 92%;
+
+        margin: 70px auto;
+    }
+
+    .stats-container {
+        grid-template-columns: 1fr;
+
+        gap: 20px;
+    }
+
+    .stat-card {
+        padding: 32px 20px;
+    }
+
+    .stat-card h2 {
+        font-size: 36px;
+    }
+
+    .stat-card p {
+        font-size: 16px;
+    }
+
+}

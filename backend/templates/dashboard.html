@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Evora Backend Dashboard</title>
+  <style>
+    /* Evora theme: black navigation, olive-green actions, clean warm white pages. */
+    :root { --green:#5b742b; --green-dark:#43581f; --ink:#1f2420; --muted:#68706a; --bg:#f6f7f3; --card:#fff; }
+    * { box-sizing:border-box } body { margin:0; font-family:Arial,sans-serif; color:var(--ink); background:var(--bg); }
+    header { padding:34px max(24px,calc((100% - 1120px)/2)); background:#0b100b; color:#fff; border-bottom:3px solid var(--green); }
+    h1 { margin:0 0 8px; font-size:32px } header p { margin:0; opacity:.9 }
+    main { max-width:1120px; margin:28px auto; padding:0 20px 50px; display:grid; gap:20px }
+    .notice,.card { background:var(--card); border-radius:16px; padding:22px; box-shadow:0 5px 18px #25301b14; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:20px; }
+    h2 { margin:0 0 15px; font-size:20px } label { display:block; font-size:13px; font-weight:bold; margin:10px 0 5px; }
+    input,select,textarea { width:100%; padding:10px; border:1px solid #d1d5db; border-radius:8px; font:inherit; } textarea { min-height:70px; resize:vertical; }
+    button { margin-top:14px; border:0; border-radius:8px; padding:10px 14px; background:var(--green); color:#fff; cursor:pointer; font-weight:bold; }
+    button:hover { background:var(--green-dark); } button.secondary { background:#e8eadf; color:var(--ink); margin-left:6px } button.danger { background:#b9372d; float:right; margin:0; }
+    .result { background:#121712; color:#e3edd2; padding:16px; border-radius:10px; overflow:auto; min-height:120px; white-space:pre-wrap; font-family:Consolas,monospace; font-size:13px; }
+    .status { color:var(--muted); margin:0 0 10px; font-size:14px }.event { border:1px solid #e5e7eb; border-radius:10px; padding:14px; margin:10px 0; } .event h3{margin:0 0 6px}.event p{margin:5px 0;color:var(--muted)}
+    code { background:#edf0e4;padding:3px 6px;border-radius:5px } .hide { display:none } @media(max-width:600px){header{padding:25px 20px}h1{font-size:26px}}
+  </style>
+</head>
+<body>
+  <header><h1>Evora Backend Dashboard</h1><p>Use this page to see and test every backend output in a simple way.</p></header>
+  <main>
+    <section class="notice"><strong>Backend status:</strong> running at <code>http://127.0.0.1:8000</code>. Create an Event Manager to add events; create a Customer to book them. Your access token stays only in this browser.</section>
+    <section class="grid">
+      <div class="card"><h2>1. Sign up</h2>
+        <label>Name</label><input id="signupName" placeholder="New User">
+        <label>Email</label><input id="signupEmail" type="email" placeholder="newuser@example.com">
+        <label>Password</label><input id="signupPassword" type="password" placeholder="Minimum 8 characters">
+        <label>Role</label><select id="signupRole"><option value="CUSTOMER">Customer</option><option value="EVENT_MANAGER">Event Manager</option></select>
+        <button onclick="signup()">Create account</button>
+      </div>
+      <div class="card"><h2>2. Log in</h2>
+        <label>Email</label><input id="loginEmail" type="email">
+        <label>Password</label><input id="loginPassword" type="password">
+        <button onclick="login()">Log in and save JWT</button><button class="secondary" onclick="logout()">Log out</button>
+        <p id="loginStatus" class="status">Not logged in</p>
+      </div>
+      <div class="card"><h2>3. My profile</h2><p class="status">Shows the currently logged-in user.</p><button onclick="profile()">Load profile</button></div>
+      <div class="card"><h2>4. My bookings</h2><p class="status">Shows bookings for the currently logged-in customer.</p><button onclick="bookings()">Load my bookings</button></div>
+      <div class="card"><h2>5. User dashboard</h2><p class="status">Profile, booking, payment and wishlist counts for the logged-in user.</p><button onclick="userDashboard()">Load user dashboard</button></div>
+      <div class="card"><h2>6. Manager/Admin dashboard</h2><p class="status">Event, booking, payment and deleted-event counts. Event Manager or Django admin only.</p><button onclick="managerDashboard()">Load manager dashboard</button></div>
+      <div class="card"><h2>7. Saved history</h2><p class="status">Shows cancellation and remove history kept for the report.</p><button onclick="activityHistory()">Load saved history</button></div>
+    </section>
+    <section class="grid">
+      <div id="createEventCard" class="card"><h2>Create event</h2><p class="status">Only an Event Manager can create an event.</p>
+        <label>Title</label><input id="eventTitle" placeholder="Wedding Celebration">
+        <label>Category</label><select id="eventCategory"><option>WEDDING</option><option>BIRTHDAY</option><option>CONCERT</option><option>CORPORATE</option><option>FESTIVAL</option></select>
+        <label>Date and time</label><input id="eventDate" type="datetime-local">
+        <label>Location</label><input id="eventLocation" placeholder="Pune">
+        <label>Description</label><textarea id="eventDescription"></textarea>
+        <label>Image URL (optional)</label><input id="eventImage" type="url">
+        <button onclick="evoraCreateEvent()">Create event</button>
+      </div>
+      <div class="card"><h2>API response</h2><p class="status">Every action's backend response is displayed here.</p><pre id="result" class="result">Ready. Create an account or load events.</pre></div>
+    </section>
+    <section class="card"><h2>All events</h2><button onclick="loadEvents()">Refresh events</button><div id="events"><p class="status">Loading events...</p></div></section>
+  </main>
+  <script>
+    const result = document.getElementById('result');
+    const api = async (url, options = {}) => {
+      const token = localStorage.getItem('evora_token');
+      const headers = {'Content-Type':'application/json', ...(options.headers || {})};
+      if (token) headers.Authorization = `Bearer ${token}`;
+      const response = await fetch(`/api${url}`, {...options, headers});
+      const data = await response.json().catch(()=>({detail:'No JSON response'}));
+      result.textContent = `${response.status} ${response.statusText}\n\n${JSON.stringify(data,null,2)}`;
+      if (!response.ok) throw new Error(data.detail || Object.values(data).flat().join(' '));
+      return data;
+    };
+    const value = id => document.getElementById(id).value;
+    const showError = error => { result.textContent = `Request failed\n\n${error.message}`; };
+    const updateLoginStatus = () => document.getElementById('loginStatus').textContent = localStorage.getItem('evora_token') ? 'JWT token saved — you are logged in.' : 'Not logged in';
+    async function signup(){try{await api('/signup/',{method:'POST',body:JSON.stringify({name:value('signupName'),email:value('signupEmail'),password:value('signupPassword'),role:value('signupRole')})});}catch(e){showError(e)}}
+    async function login(){try{const data=await api('/login/',{method:'POST',body:JSON.stringify({email:value('loginEmail'),password:value('loginPassword')})});localStorage.setItem('evora_token',data.access);localStorage.setItem('evora_refresh',data.refresh);updateLoginStatus();}catch(e){showError(e)}}
+    function logout(){localStorage.removeItem('evora_token');localStorage.removeItem('evora_refresh');updateLoginStatus();result.textContent='Logged out. JWT token removed from this browser.'}
+    async function profile(){try{await api('/profile/')}catch(e){showError(e)}}
+    async function bookings(){try{await api('/my-bookings/')}catch(e){showError(e)}}
+    async function userDashboard(){try{await api('/dashboard/user/')}catch(e){showError(e)}}
+    async function managerDashboard(){try{await api('/dashboard/manager/')}catch(e){showError(e)}}
+    async function activityHistory(){try{await api('/activity/')}catch(e){showError(e)}}
+    // Use a unique name: `createEvent` is already a built-in browser method.
+    async function evoraCreateEvent(){try{await api('/events/',{method:'POST',body:JSON.stringify({title:value('eventTitle'),category:value('eventCategory'),date:value('eventDate'),location:value('eventLocation'),description:value('eventDescription'),image:value('eventImage')})});loadEvents()}catch(e){showError(e)}}
+    async function bookEvent(id){try{await api('/register/',{method:'POST',body:JSON.stringify({event_id:id})});}catch(e){showError(e)}}
+    async function updateEvent(id){const nextTitle=prompt('New event title:');if(!nextTitle)return;const nextLocation=prompt('New location:');if(!nextLocation)return;try{await api(`/events/${id}/`,{method:'PATCH',body:JSON.stringify({title:nextTitle,location:nextLocation})});loadEvents()}catch(e){showError(e)}}
+    async function deleteEvent(id){if(!confirm('Delete this event?'))return;try{await api(`/events/${id}/`,{method:'DELETE'});loadEvents()}catch(e){showError(e)}}
+    async function loadEvents(){const list=document.getElementById('events');try{const events=await api('/events/');list.innerHTML=events.length?events.map(e=>`<div class="event"><button class="danger" onclick="deleteEvent(${e.id})">Delete</button><h3>${e.title}</h3><p><b>${e.category}</b> · ${new Date(e.date).toLocaleString()}</p><p>${e.location}</p><p>${e.description || 'No description'}</p><button onclick="bookEvent(${e.id})">Book this event</button><button class="secondary" onclick="updateEvent(${e.id})">Edit event</button></div>`).join(''):'<p class="status">No events yet. Log in as Event Manager and create one.</p>';}catch(e){list.innerHTML=`<p class="form-error">${e.message}</p>`;showError(e)}}
+    updateLoginStatus();loadEvents();
+  </script>
+</body>
+</html>

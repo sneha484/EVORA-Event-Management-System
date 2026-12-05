@@ -1,0 +1,37 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Setup Evora Backend",
+      "type": "shell",
+      "command": "powershell",
+      "args": ["-ExecutionPolicy", "Bypass", "-File", ".\\setup.ps1"],
+      "problemMatcher": []
+    },
+    {
+      "label": "Run Migrations",
+      "type": "shell",
+      "command": ".\\.venv\\Scripts\\python.exe manage.py migrate",
+      "problemMatcher": []
+    },
+    {
+      "label": "Start Evora Backend (One Click)",
+      "type": "shell",
+      "command": "cmd",
+      "args": ["/c", "RUN_BACKEND.bat"],
+      "options": { "cwd": "${workspaceFolder}" },
+      "group": { "kind": "build", "isDefault": true },
+      "presentation": { "reveal": "always", "panel": "dedicated", "clear": true },
+      "isBackground": true,
+      "problemMatcher": {
+        "owner": "django",
+        "pattern": [{ "regexp": ".", "file": 1, "location": 2, "message": 3 }],
+        "background": {
+          "activeOnStart": true,
+          "beginsPattern": "Starting development server",
+          "endsPattern": "Starting development server"
+        }
+      }
+    }
+  ]
+}

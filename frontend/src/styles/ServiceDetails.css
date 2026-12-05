@@ -1,0 +1,317 @@
+/* =========================================================
+   EVORA SERVICE DETAILS PAGE
+   Theme: White + Olive Green
+========================================================= */
+
+.service-details-page {
+  min-height: 100vh;
+
+  background: #f7f8f1;
+
+  padding-bottom: 80px;
+
+  color: #20241b;
+}
+
+
+/* =========================================================
+   HERO
+========================================================= */
+
+.service-details-hero {
+  text-align: center;
+
+  padding: 90px 20px;
+
+  background: linear-gradient(
+    135deg,
+    #ffffff,
+    #f1f3e7
+  );
+
+  border-bottom: 1px solid #dfe4c9;
+}
+
+.service-details-icon {
+  width: 80px;
+  height: 80px;
+
+  margin: 0 auto 20px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  background: #eef1e4;
+
+  border: 1px solid #dfe4c9;
+
+  border-radius: 50%;
+
+  font-size: 38px;
+
+  color: #68752f;
+
+  box-shadow: 0 10px 30px rgba(70, 80, 40, 0.12);
+}
+
+.service-details-hero span {
+  color: #718238;
+
+  font-size: 13px;
+
+  font-weight: 700;
+
+  letter-spacing: 2px;
+}
+
+.service-details-hero h1 {
+  font-size: 48px;
+
+  margin: 15px 0;
+
+  color: #20241b;
+}
+
+.service-details-hero p {
+  max-width: 700px;
+
+  margin: auto;
+
+  color: #666b5c;
+
+  font-size: 17px;
+
+  line-height: 1.7;
+}
+
+
+/* =========================================================
+   CONTENT
+========================================================= */
+
+.service-details-content {
+  width: 90%;
+
+  max-width: 1100px;
+
+  margin: 70px auto 0;
+
+  text-align: center;
+}
+
+.service-details-content h2 {
+  font-size: 32px;
+
+  color: #68752f;
+
+  margin-bottom: 10px;
+}
+
+.service-intro {
+  color: #666b5c;
+
+  margin-bottom: 40px;
+}
+
+
+/* =========================================================
+   FEATURE GRID
+========================================================= */
+
+.service-feature-grid {
+  display: grid;
+
+  grid-template-columns: repeat(3, 1fr);
+
+  gap: 22px;
+}
+
+
+/* =========================================================
+   FEATURE CARD
+========================================================= */
+
+.service-feature-card {
+  background: #ffffff;
+
+  padding: 25px;
+
+  border-radius: 18px;
+
+  text-align: left;
+
+  border: 1px solid #dfe4c9;
+
+  box-shadow: 0 8px 25px rgba(70, 80, 40, 0.08);
+
+  transition: 0.3s;
+}
+
+.service-feature-card:hover {
+  transform: translateY(-6px);
+
+  border-color: #788638;
+
+  box-shadow: 0 15px 35px rgba(120, 134, 56, 0.15);
+}
+
+.feature-number {
+  color: #788638;
+
+  font-size: 13px;
+
+  font-weight: 700;
+
+  margin-bottom: 18px;
+}
+
+.service-feature-card h3 {
+  color: #20241b;
+
+  margin-bottom: 10px;
+}
+
+.service-feature-card p {
+  color: #55594d;
+
+  font-size: 14px;
+
+  line-height: 1.6;
+}
+
+
+/* =========================================================
+   BACK HOME BUTTON
+========================================================= */
+
+.back-home-btn {
+  margin-top: 45px;
+
+  padding: 13px 28px;
+
+  border: none;
+
+  border-radius: 30px;
+
+  background: linear-gradient(
+    135deg,
+    #68752f,
+    #9aaa4b
+  );
+
+  color: #ffffff;
+
+  font-size: 15px;
+
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+.back-home-btn:hover {
+  background: linear-gradient(
+    135deg,
+    #788638,
+    #a8b85b
+  );
+
+  transform: translateY(-2px);
+
+  box-shadow: 0 8px 20px rgba(120, 134, 56, 0.25);
+}
+
+
+/* =========================================================
+   SERVICE NOT FOUND
+========================================================= */
+
+.service-not-found {
+  text-align: center;
+
+  padding: 100px 20px;
+
+  color: #20241b;
+}
+
+.service-not-found h2 {
+  color: #68752f;
+}
+
+.service-not-found p {
+  color: #666b5c;
+}
+
+.service-not-found button {
+  padding: 12px 25px;
+
+  border: none;
+
+  border-radius: 25px;
+
+  background: linear-gradient(
+    135deg,
+    #68752f,
+    #9aaa4b
+  );
+
+  color: #ffffff;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+.service-not-found button:hover {
+  background: #788638;
+
+  transform: translateY(-2px);
+
+  box-shadow: 0 8px 20px rgba(120, 134, 56, 0.25);
+}
+
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media (max-width: 900px) {
+
+  .service-feature-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .service-details-hero h1 {
+    font-size: 40px;
+  }
+
+}
+
+
+@media (max-width: 600px) {
+
+  .service-feature-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .service-details-hero {
+    padding: 60px 20px;
+  }
+
+  .service-details-hero h1 {
+    font-size: 32px;
+  }
+
+  .service-details-hero p {
+    font-size: 15px;
+  }
+
+  .service-details-content {
+    width: 92%;
+    margin-top: 50px;
+  }
+
+}

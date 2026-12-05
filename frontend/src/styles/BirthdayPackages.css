@@ -1,0 +1,236 @@
+/* ==============================
+   EVORA BIRTHDAY PACKAGES PAGE
+   ============================== */
+
+.birthday-packages-page {
+    width: 90%;
+
+    max-width: 1300px;
+
+    margin: 120px auto 70px;
+
+    text-align: center;
+
+    color: #222222;
+}
+
+
+/* ==============================
+   HEADING
+   ============================== */
+
+.birthday-packages-page h1 {
+    font-size: 45px;
+
+    color: #556b2f;
+
+    font-weight: 700;
+
+    margin-bottom: 10px;
+}
+
+
+.birthday-packages-page > p {
+    color: #555555;
+
+    margin: 15px 0 45px;
+
+    font-size: 17px;
+
+    line-height: 1.6;
+}
+
+
+/* ==============================
+   PACKAGE GRID
+   ============================== */
+
+.package-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(auto-fit, minmax(330px, 1fr));
+
+    gap: 30px;
+}
+
+
+/* ==============================
+   PACKAGE CARD
+   ============================== */
+
+.package-card {
+    background: #ffffff;
+
+    color: #222222;
+
+    border-radius: 20px;
+
+    overflow: hidden;
+
+    box-shadow:
+        0 10px 30px rgba(0, 0, 0, 0.10);
+
+    border: 1px solid #e1e5da;
+
+    transition: all 0.3s ease;
+}
+
+
+.package-card:hover {
+    transform: translateY(-10px);
+
+    border-color: #556b2f;
+
+    box-shadow:
+        0 18px 35px rgba(85, 107, 47, 0.18);
+}
+
+
+/* ==============================
+   PACKAGE IMAGE
+   ============================== */
+
+.package-card img {
+    width: 100%;
+
+    height: 230px;
+
+    object-fit: cover;
+
+    display: block;
+}
+
+
+/* ==============================
+   PACKAGE TITLE
+   ============================== */
+
+.package-card h2 {
+    margin: 20px 20px 10px;
+
+    color: #222222;
+
+    font-size: 25px;
+
+    font-weight: 700;
+}
+
+
+/* ==============================
+   PACKAGE PRICE
+   ============================== */
+
+.package-card h3 {
+    color: #556b2f;
+
+    margin: 10px 0;
+
+    font-size: 25px;
+
+    font-weight: 700;
+}
+
+
+/* ==============================
+   PACKAGE DESCRIPTION
+   ============================== */
+
+.package-card p {
+    margin: 8px 20px;
+
+    color: #555555;
+
+    font-size: 16px;
+
+    line-height: 1.5;
+}
+
+
+/* ==============================
+   BUTTON
+   ============================== */
+
+.package-card button {
+    margin: 25px;
+
+    width: calc(100% - 50px);
+
+    padding: 15px;
+
+    border: none;
+
+    border-radius: 12px;
+
+    background: #556b2f;
+
+    color: #ffffff;
+
+    cursor: pointer;
+
+    font-size: 17px;
+
+    font-weight: 600;
+
+    transition: all 0.3s ease;
+}
+
+
+.package-card button:hover {
+    background: #465a25;
+
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 7px 18px rgba(85, 107, 47, 0.25);
+}
+
+
+/* ==============================
+   MOBILE
+   ============================== */
+
+@media (max-width: 768px) {
+
+    .birthday-packages-page {
+        width: 92%;
+
+        margin: 95px auto 50px;
+    }
+
+    .birthday-packages-page h1 {
+        font-size: 32px;
+    }
+
+    .birthday-packages-page > p {
+        font-size: 15px;
+
+        margin-bottom: 30px;
+    }
+
+    .package-grid {
+        grid-template-columns: 1fr;
+
+        gap: 20px;
+    }
+
+    .package-card img {
+        height: 220px;
+    }
+
+    .package-card h2 {
+        font-size: 22px;
+    }
+
+    .package-card h3 {
+        font-size: 23px;
+    }
+
+    .package-card p {
+        font-size: 15px;
+    }
+
+    .package-card button {
+        font-size: 16px;
+    }
+}

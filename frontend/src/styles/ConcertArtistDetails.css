@@ -1,0 +1,547 @@
+/* =========================================
+   ARTIST DETAILS PAGE
+========================================= */
+
+.artist-details-page {
+  width: 100%;
+  min-height: 100vh;
+  background: #f5f7f2;
+  color: #20231c;
+  padding-top: 90px;
+}
+
+
+/* =========================================
+   HERO
+========================================= */
+
+.artist-hero {
+  position: relative;
+  width: 100%;
+  height: 520px;
+  overflow: hidden;
+  background: #20231c;
+}
+
+.artist-hero img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+.artist-hero-overlay {
+  position: absolute;
+  inset: 0;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+
+  padding: 60px 7%;
+
+  background: linear-gradient(
+    to top,
+    rgba(20, 25, 15, 0.92),
+    rgba(20, 25, 15, 0.45),
+    rgba(20, 25, 15, 0.05)
+  );
+
+  color: #ffffff;
+}
+
+
+/* =========================================
+   LIVE BADGE
+========================================= */
+
+.live-badge {
+  display: inline-block;
+  width: fit-content;
+
+  padding: 8px 16px;
+  margin-bottom: 15px;
+
+  border-radius: 30px;
+
+  background: #556b2f;
+  color: #ffffff;
+
+  font-size: 14px;
+  font-weight: 700;
+
+  box-shadow: 0 5px 15px rgba(85, 107, 47, 0.25);
+}
+
+
+/* =========================================
+   HERO TITLE
+========================================= */
+
+.artist-hero-overlay h1 {
+  margin: 0 0 12px;
+
+  font-size: 52px;
+  font-weight: 800;
+
+  color: #ffffff;
+}
+
+.artist-hero-overlay p {
+  margin: 0;
+
+  max-width: 650px;
+
+  font-size: 18px;
+  line-height: 1.6;
+
+  color: #f0f0f0;
+}
+
+
+/* =========================================
+   MAIN CONTENT
+========================================= */
+
+.artist-details-container {
+  width: 88%;
+  max-width: 1200px;
+
+  margin: -45px auto 70px;
+
+  position: relative;
+  z-index: 5;
+
+  display: grid;
+  grid-template-columns: 1.25fr 0.75fr;
+
+  gap: 30px;
+  align-items: start;
+}
+
+
+/* =========================================
+   INFO CARD
+========================================= */
+
+.artist-info-card {
+  background: #ffffff;
+
+  border: 1px solid #e1e4d9;
+  border-radius: 22px;
+
+  padding: 35px;
+
+  box-shadow: 0 12px 32px rgba(32, 35, 28, 0.08);
+}
+
+
+/* =========================================
+   HEADING
+========================================= */
+
+.artist-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.event-label {
+  display: block;
+
+  margin-bottom: 8px;
+
+  color: #718238;
+
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.artist-heading h2 {
+  margin: 0;
+
+  font-size: 32px;
+  color: #20231c;
+}
+
+.artist-rating {
+  padding: 8px 14px;
+
+  border-radius: 30px;
+
+  background: #eef2e5;
+  color: #556b2f;
+
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+
+/* =========================================
+   EVENT INFO GRID
+========================================= */
+
+.event-info-grid {
+  display: grid;
+
+  grid-template-columns: repeat(2, 1fr);
+
+  gap: 15px;
+
+  margin-bottom: 30px;
+}
+
+.event-info-item {
+  display: flex;
+  align-items: center;
+
+  gap: 14px;
+
+  padding: 18px;
+
+  background: #f7f8f3;
+
+  border: 1px solid #e1e4d9;
+  border-radius: 14px;
+
+  transition: 0.25s ease;
+}
+
+.event-info-item:hover {
+  transform: translateY(-2px);
+
+  border-color: #cbd5b8;
+
+  box-shadow: 0 6px 18px rgba(85, 107, 47, 0.08);
+}
+
+.event-info-item > span {
+  width: 45px;
+  height: 45px;
+
+  flex-shrink: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  background: #eef2e5;
+
+  color: #556b2f;
+
+  font-size: 21px;
+}
+
+.event-info-item small {
+  display: block;
+
+  margin-bottom: 5px;
+
+  color: #777;
+
+  font-size: 11px;
+
+  text-transform: uppercase;
+  font-weight: 700;
+}
+
+.event-info-item strong {
+  display: block;
+
+  color: #20231c;
+
+  font-size: 15px;
+}
+
+
+/* =========================================
+   ABOUT EVENT
+========================================= */
+
+.about-event {
+  border-top: 1px solid #e5e8df;
+
+  padding-top: 25px;
+}
+
+.about-event h3 {
+  margin: 0 0 12px;
+
+  font-size: 25px;
+
+  color: #20231c;
+}
+
+.about-event p {
+  margin: 0;
+
+  color: #666666;
+
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+
+/* =========================================
+   HIGHLIGHTS
+========================================= */
+
+.event-highlights {
+  display: flex;
+  flex-wrap: wrap;
+
+  gap: 12px;
+
+  margin-top: 25px;
+  padding-top: 22px;
+
+  border-top: 1px solid #e5e8df;
+}
+
+.event-highlights div {
+  padding: 9px 14px;
+
+  border-radius: 20px;
+
+  background: #eef2e5;
+
+  color: #556b2f;
+
+  font-size: 13px;
+  font-weight: 700;
+
+  transition: 0.25s ease;
+}
+
+.event-highlights div:hover {
+  background: #556b2f;
+  color: #ffffff;
+}
+
+
+/* =========================================
+   BOOKING CARD
+========================================= */
+
+.artist-booking-card {
+  background: #ffffff;
+
+  border: 1px solid #e1e4d9;
+  border-radius: 22px;
+
+  padding: 32px;
+
+  box-shadow: 0 12px 32px rgba(32, 35, 28, 0.09);
+
+  position: sticky;
+  top: 110px;
+}
+
+.booking-label {
+  display: block;
+
+  margin-bottom: 12px;
+
+  color: #718238;
+
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.artist-booking-card h3 {
+  margin: 0 0 10px;
+
+  font-size: 27px;
+
+  color: #20231c;
+}
+
+.artist-booking-card > p {
+  margin: 0 0 25px;
+
+  color: #666666;
+
+  line-height: 1.6;
+  font-size: 15px;
+}
+
+
+/* =========================================
+   PRICE BOX
+========================================= */
+
+.price-box {
+  display: flex;
+  flex-direction: column;
+
+  gap: 6px;
+
+  padding: 18px;
+  margin-bottom: 20px;
+
+  background: #f7f8f3;
+
+  border: 1px solid #e1e4d9;
+  border-radius: 14px;
+}
+
+.price-box span {
+  color: #777777;
+  font-size: 13px;
+}
+
+.price-box strong {
+  color: #556b2f;
+  font-size: 27px;
+}
+
+
+/* =========================================
+   BOOK BUTTON
+========================================= */
+
+.artist-book-btn {
+  width: 100%;
+  height: 52px;
+
+  border: none;
+  border-radius: 12px;
+
+  background: linear-gradient(
+    135deg,
+    #556b2f,
+    #718238
+  );
+
+  color: #ffffff;
+
+  font-size: 17px;
+  font-weight: 700;
+
+  cursor: pointer;
+
+  transition: 0.3s ease;
+}
+
+.artist-book-btn:hover {
+  transform: translateY(-2px);
+
+  background: linear-gradient(
+    135deg,
+    #718238,
+    #8a963f
+  );
+
+  box-shadow: 0 8px 20px rgba(85, 107, 47, 0.25);
+}
+
+.secure-text {
+  display: block;
+
+  margin-top: 15px;
+
+  text-align: center;
+
+  color: #777777;
+
+  font-size: 12px;
+}
+
+
+/* =========================================
+   NOT FOUND
+========================================= */
+
+.not-found {
+  text-align: center;
+
+  padding-top: 180px;
+
+  color: #20231c;
+}
+
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 900px) {
+
+  .artist-hero {
+    height: 450px;
+  }
+
+  .artist-hero-overlay {
+    padding: 40px 5%;
+  }
+
+  .artist-hero-overlay h1 {
+    font-size: 40px;
+  }
+
+  .artist-details-container {
+    grid-template-columns: 1fr;
+  }
+
+  .artist-booking-card {
+    position: static;
+  }
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+
+  .artist-details-page {
+    padding-top: 75px;
+  }
+
+  .artist-hero {
+    height: 430px;
+  }
+
+  .artist-hero-overlay {
+    padding: 30px 20px;
+  }
+
+  .artist-hero-overlay h1 {
+    font-size: 32px;
+  }
+
+  .artist-hero-overlay p {
+    font-size: 15px;
+  }
+
+  .artist-details-container {
+    width: 92%;
+
+    margin-top: -25px;
+  }
+
+  .artist-info-card,
+  .artist-booking-card {
+    padding: 22px;
+  }
+
+  .artist-heading {
+    flex-direction: column;
+  }
+
+  .artist-heading h2 {
+    font-size: 26px;
+  }
+
+  .event-info-grid {
+    grid-template-columns: 1fr;
+  }
+}

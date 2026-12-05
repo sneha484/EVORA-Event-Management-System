@@ -1,0 +1,274 @@
+/* ==============================
+   EVORA BOOKING FORM PAGE
+   ============================== */
+
+.booking-page {
+    width: 90%;
+    max-width: 1400px;
+
+    margin: 120px auto 60px;
+
+    display: grid;
+
+    grid-template-columns: 2fr 1fr;
+
+    gap: 35px;
+
+    color: #222222;
+}
+
+
+/* ==============================
+   LEFT - BOOKING FORM
+   ============================== */
+
+.booking-form {
+    background: #ffffff;
+
+    padding: 40px;
+
+    border-radius: 20px;
+
+    box-shadow:
+        0 15px 35px rgba(0, 0, 0, 0.10);
+
+    border: 1px solid #dfe5d5;
+}
+
+
+.booking-form h1 {
+    color: #556b2f;
+
+    margin-bottom: 30px;
+
+    font-size: 38px;
+
+    font-weight: 700;
+}
+
+
+/* ==============================
+   FORM INPUTS
+   ============================== */
+
+.booking-form input,
+.booking-form textarea,
+.booking-form select {
+    width: 100%;
+
+    padding: 16px;
+
+    margin-bottom: 18px;
+
+    border: 1px solid #d5d9cf;
+
+    border-radius: 12px;
+
+    font-size: 17px;
+
+    outline: none;
+
+    transition: all 0.3s ease;
+
+    background: #ffffff;
+
+    color: #222222;
+
+    box-sizing: border-box;
+}
+
+
+/* PLACEHOLDER */
+
+.booking-form input::placeholder,
+.booking-form textarea::placeholder {
+    color: #888888;
+}
+
+
+/* FOCUS */
+
+.booking-form input:focus,
+.booking-form textarea:focus,
+.booking-form select:focus {
+    border-color: #556b2f;
+
+    box-shadow:
+        0 0 0 3px rgba(85, 107, 47, 0.10);
+}
+
+
+/* SELECT OPTIONS */
+
+.booking-form select option {
+    background: #ffffff;
+
+    color: #222222;
+}
+
+
+/* ==============================
+   SUBMIT BUTTON
+   ============================== */
+
+.booking-form button {
+    width: 100%;
+
+    padding: 18px;
+
+    border: none;
+
+    border-radius: 12px;
+
+    background: #556b2f;
+
+    color: #ffffff;
+
+    font-size: 19px;
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition: all 0.3s ease;
+}
+
+
+.booking-form button:hover {
+    background: #465a25;
+
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 8px 20px rgba(85, 107, 47, 0.25);
+}
+
+
+/* ==============================
+   RIGHT - BOOKING SUMMARY
+   ============================== */
+
+.booking-summary {
+    background: #ffffff;
+
+    border-radius: 20px;
+
+    overflow: hidden;
+
+    box-shadow:
+        0 15px 35px rgba(0, 0, 0, 0.10);
+
+    height: fit-content;
+
+    position: sticky;
+
+    top: 120px;
+
+    border: 1px solid #dfe5d5;
+}
+
+
+/* SUMMARY IMAGE */
+
+.booking-summary img {
+    width: 100%;
+
+    height: 250px;
+
+    object-fit: cover;
+
+    display: block;
+}
+
+
+/* SUMMARY TITLE */
+
+.booking-summary h2 {
+    padding: 20px 25px 5px;
+
+    color: #222222;
+
+    font-size: 25px;
+
+    font-weight: 700;
+}
+
+
+/* SUMMARY PRICE */
+
+.booking-summary h3 {
+    padding: 0 25px;
+
+    color: #556b2f;
+
+    font-size: 34px;
+
+    font-weight: 700;
+}
+
+
+/* SUMMARY DESCRIPTION */
+
+.booking-summary p {
+    padding: 8px 25px;
+
+    color: #555555;
+
+    font-size: 17px;
+
+    line-height: 1.5;
+}
+
+
+/* ==============================
+   MOBILE
+   ============================== */
+
+@media (max-width: 900px) {
+
+    .booking-page {
+        width: 92%;
+
+        grid-template-columns: 1fr;
+
+        margin: 95px auto 50px;
+
+        gap: 25px;
+    }
+
+    .booking-form {
+        padding: 25px;
+    }
+
+    .booking-form h1 {
+        font-size: 30px;
+    }
+
+    .booking-form input,
+    .booking-form textarea,
+    .booking-form select {
+        padding: 14px;
+
+        font-size: 15px;
+    }
+
+    .booking-summary {
+        position: static;
+    }
+
+    .booking-summary img {
+        height: 220px;
+    }
+
+    .booking-summary h2 {
+        font-size: 23px;
+    }
+
+    .booking-summary h3 {
+        font-size: 28px;
+    }
+
+    .booking-summary p {
+        font-size: 15px;
+    }
+}

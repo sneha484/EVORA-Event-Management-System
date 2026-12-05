@@ -1,0 +1,632 @@
+/* =========================================
+   EVORA EVENT DETAILS PAGE
+   BLACK + OLIVE GREEN + WHITE THEME
+========================================= */
+
+.event-details-page {
+    width: 90%;
+    max-width: 1300px;
+    margin: 120px auto 100px;
+    color: #ffffff;
+}
+
+/* =========================================
+   EVENT BANNER
+========================================= */
+
+.event-banner {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    display: block;
+
+    border-radius: 25px;
+
+    box-shadow:
+        0 20px 40px rgba(0, 0, 0, 0.6);
+
+    transition: 0.4s ease;
+}
+
+.event-banner:hover {
+    transform: scale(1.01);
+}
+
+/* =========================================
+   MAIN EVENT CONTENT
+========================================= */
+
+.event-content {
+    display: grid;
+
+    grid-template-columns: 2fr 1fr;
+
+    gap: 40px;
+
+    margin-top: 40px;
+
+    align-items: start;
+}
+
+/* =========================================
+   LEFT CONTENT
+========================================= */
+
+.left-content {
+    background: #11140d;
+
+    padding: 35px;
+
+    border-radius: 25px;
+
+    border: 1px solid #39401f;
+
+    box-shadow:
+        0 15px 35px rgba(0, 0, 0, 0.45);
+}
+
+/* =========================================
+   STATUS
+========================================= */
+
+.status {
+    display: inline-block;
+
+    background: #788638;
+
+    color: #ffffff;
+
+    padding: 8px 18px;
+
+    border-radius: 30px;
+
+    font-size: 14px;
+
+    font-weight: 700;
+
+    margin-bottom: 10px;
+}
+
+/* =========================================
+   EVENT TITLE
+========================================= */
+
+.left-content h1 {
+    font-size: 46px;
+
+    line-height: 1.2;
+
+    margin: 18px 0;
+
+    color: #b6c76a;
+
+    font-weight: 800;
+}
+
+/* =========================================
+   RATING
+========================================= */
+
+.rating {
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    color: #d4df91;
+
+    font-size: 20px;
+
+    margin-bottom: 25px;
+
+    font-weight: 600;
+}
+
+/* =========================================
+   EVENT INFORMATION
+========================================= */
+
+.left-content p {
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    font-size: 18px;
+
+    color: #cccccc;
+
+    margin: 18px 0;
+
+    line-height: 1.5;
+}
+
+/* =========================================
+   DESCRIPTION
+========================================= */
+
+.description {
+    line-height: 1.9;
+
+    margin-top: 30px;
+
+    color: #cccccc;
+
+    font-size: 16px;
+}
+
+/* =========================================
+   BOOKING BOX
+========================================= */
+
+.booking-box {
+    background: #171a12;
+
+    padding: 35px;
+
+    border-radius: 25px;
+
+    height: fit-content;
+
+    box-shadow:
+        0 15px 35px rgba(0, 0, 0, 0.5);
+
+    position: sticky;
+
+    top: 100px;
+
+    border: 1px solid #39401f;
+}
+
+/* =========================================
+   BOOKING PRICE
+========================================= */
+
+.booking-box h2 {
+    font-size: 40px;
+
+    color: #b6c76a;
+
+    margin: 0 0 20px;
+
+    font-weight: 800;
+}
+
+/* =========================================
+   BOOKING TEXT
+========================================= */
+
+.booking-box h3 {
+    margin: 15px 0 30px;
+
+    color: #ffffff;
+
+    font-size: 18px;
+
+    line-height: 1.5;
+}
+
+/* =========================================
+   BOOK BUTTON
+========================================= */
+
+.booking-box button {
+    width: 100%;
+
+    padding: 18px;
+
+    border: none;
+
+    border-radius: 14px;
+
+    background:
+        linear-gradient(
+            45deg,
+            #68752f,
+            #9aaa4b
+        );
+
+    color: #ffffff;
+
+    font-size: 18px;
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition: 0.3s ease;
+}
+
+.booking-box button:hover {
+    transform: translateY(-4px);
+
+    box-shadow:
+        0 12px 25px rgba(120, 134, 56, 0.35);
+
+    background:
+        linear-gradient(
+            45deg,
+            #788638,
+            #b6c76a
+        );
+}
+
+/* =========================================
+   HIGHLIGHTS
+========================================= */
+
+.highlights {
+    margin-top: 80px;
+}
+
+.highlights h2 {
+    font-size: 36px;
+
+    margin-bottom: 30px;
+
+    color: #b6c76a;
+
+    font-weight: 800;
+}
+
+/* =========================================
+   HIGHLIGHT GRID
+========================================= */
+
+.highlight-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 20px;
+}
+
+/* =========================================
+   HIGHLIGHT CARD
+========================================= */
+
+.highlight-card {
+    background: #171a12;
+
+    padding: 30px;
+
+    border-radius: 20px;
+
+    font-size: 20px;
+
+    font-weight: 600;
+
+    text-align: center;
+
+    box-shadow:
+        0 12px 25px rgba(0, 0, 0, 0.45);
+
+    border: 1px solid #39401f;
+
+    transition: 0.3s ease;
+
+    color: #ffffff;
+}
+
+.highlight-card:hover {
+    transform: translateY(-8px);
+
+    background: #788638;
+
+    color: #ffffff;
+
+    border-color: #b6c76a;
+
+    box-shadow:
+        0 15px 30px rgba(120, 134, 56, 0.3);
+}
+
+/* =========================================
+   GALLERY
+========================================= */
+
+.gallery {
+    margin-top: 90px;
+}
+
+.gallery h2 {
+    font-size: 36px;
+
+    margin-bottom: 30px;
+
+    color: #b6c76a;
+
+    font-weight: 800;
+}
+
+/* =========================================
+   GALLERY GRID
+========================================= */
+
+.gallery-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, 1fr);
+
+    gap: 20px;
+}
+
+/* =========================================
+   GALLERY IMAGE
+========================================= */
+
+.gallery-grid img {
+    width: 100%;
+
+    height: 230px;
+
+    object-fit: cover;
+
+    border-radius: 20px;
+
+    transition: 0.3s ease;
+
+    cursor: pointer;
+
+    border: 1px solid #39401f;
+}
+
+.gallery-grid img:hover {
+    transform: scale(1.05);
+
+    box-shadow:
+        0 10px 25px rgba(120, 134, 56, 0.3);
+
+    border-color: #788638;
+}
+
+/* =========================================
+   INCLUDED SERVICES
+========================================= */
+
+.included {
+    margin-top: 90px;
+}
+
+.included h2 {
+    font-size: 36px;
+
+    margin-bottom: 25px;
+
+    color: #b6c76a;
+
+    font-weight: 800;
+}
+
+/* =========================================
+   INCLUDED LIST
+========================================= */
+
+.included ul {
+    list-style: none;
+
+    padding: 0;
+
+    margin: 0;
+}
+
+.included li {
+    font-size: 18px;
+
+    margin: 18px 0;
+
+    padding: 15px 20px;
+
+    background: #171a12;
+
+    border-left:
+        6px solid #788638;
+
+    border-radius: 12px;
+
+    color: #dddddd;
+
+    border-top:
+        1px solid #2d321c;
+
+    border-right:
+        1px solid #2d321c;
+
+    border-bottom:
+        1px solid #2d321c;
+
+    transition: 0.3s ease;
+}
+
+.included li:hover {
+    background: #20251a;
+
+    border-left-color: #b6c76a;
+
+    transform: translateX(5px);
+
+    color: #ffffff;
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 1100px) {
+
+    .event-details-page {
+        width: 92%;
+    }
+
+    .event-content {
+        grid-template-columns: 1.5fr 1fr;
+
+        gap: 25px;
+    }
+
+    .left-content h1 {
+        font-size: 40px;
+    }
+
+    .gallery-grid {
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 900px) {
+
+    .event-details-page {
+        width: 92%;
+
+        margin:
+            100px auto 70px;
+    }
+
+    .event-banner {
+        height: 300px;
+
+        border-radius: 18px;
+    }
+
+    .event-content {
+        grid-template-columns: 1fr;
+
+        gap: 25px;
+    }
+
+    .left-content {
+        padding: 25px;
+
+        border-radius: 20px;
+    }
+
+    .left-content h1 {
+        font-size: 34px;
+    }
+
+    .booking-box {
+        position: static;
+
+        padding: 28px;
+
+        border-radius: 20px;
+    }
+
+    .booking-box h2 {
+        font-size: 34px;
+    }
+
+    .highlight-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .highlight-card {
+        padding: 25px;
+    }
+
+    .gallery-grid {
+        grid-template-columns:
+            repeat(2, 1fr);
+
+        gap: 15px;
+    }
+
+    .gallery-grid img {
+        height: 190px;
+    }
+
+    .highlights,
+    .gallery,
+    .included {
+        margin-top: 60px;
+    }
+
+    .highlights h2,
+    .gallery h2,
+    .included h2 {
+        font-size: 30px;
+    }
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+
+    .event-details-page {
+        width: 94%;
+
+        margin:
+            90px auto 50px;
+    }
+
+    .event-banner {
+        height: 240px;
+
+        border-radius: 15px;
+    }
+
+    .left-content {
+        padding: 20px;
+    }
+
+    .left-content h1 {
+        font-size: 28px;
+    }
+
+    .left-content p {
+        font-size: 15px;
+    }
+
+    .rating {
+        font-size: 17px;
+    }
+
+    .description {
+        font-size: 15px;
+
+        line-height: 1.7;
+    }
+
+    .booking-box {
+        padding: 22px;
+    }
+
+    .booking-box h2 {
+        font-size: 30px;
+    }
+
+    .booking-box h3 {
+        font-size: 16px;
+    }
+
+    .booking-box button {
+        padding: 15px;
+
+        font-size: 16px;
+    }
+
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-grid img {
+        height: 220px;
+    }
+
+    .included li {
+        font-size: 16px;
+
+        padding: 14px 16px;
+    }
+}

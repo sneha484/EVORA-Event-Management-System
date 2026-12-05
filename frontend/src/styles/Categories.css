@@ -1,0 +1,196 @@
+/* ==============================
+   EVORA CATEGORIES
+   ============================== */
+
+.categories {
+    width: 90%;
+
+    max-width: 1300px;
+
+    margin: 100px auto;
+
+    text-align: center;
+
+    color: #222222;
+}
+
+
+/* ==============================
+   SECTION HEADING
+   ============================== */
+
+.categories h2 {
+    font-size: 44px;
+
+    color: #556b2f;
+
+    margin-bottom: 10px;
+
+    font-weight: 800;
+}
+
+
+/* ==============================
+   SECTION DESCRIPTION
+   ============================== */
+
+.categories p {
+    color: #555555;
+
+    font-size: 18px;
+
+    margin-bottom: 45px;
+
+    line-height: 1.6;
+}
+
+
+/* ==============================
+   CATEGORY GRID
+   ============================== */
+
+.category-container {
+    display: grid;
+
+    grid-template-columns:
+        repeat(auto-fit, minmax(180px, 1fr));
+
+    gap: 25px;
+}
+
+
+/* ==============================
+   CATEGORY CARD
+   ============================== */
+
+.category-card {
+    background: #ffffff;
+
+    border: 1px solid #dfe5d5;
+
+    border-radius: 22px;
+
+    padding: 35px 20px;
+
+    cursor: pointer;
+
+    transition: all 0.35s ease;
+
+    box-shadow:
+        0 12px 30px rgba(0, 0, 0, 0.08);
+
+    color: #222222;
+}
+
+
+.category-card:hover {
+    transform: translateY(-10px);
+
+    background: #556b2f;
+
+    color: #ffffff;
+
+    border-color: #556b2f;
+
+    box-shadow:
+        0 20px 40px rgba(85, 107, 47, 0.25);
+}
+
+
+/* ==============================
+   CATEGORY ICON
+   ============================== */
+
+.category-icon {
+    width: 75px;
+
+    height: 75px;
+
+    margin: 0 auto 18px;
+
+    border-radius: 50%;
+
+    background: #f1f4e9;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    font-size: 36px;
+
+    transition: all 0.3s ease;
+
+    color: #556b2f;
+}
+
+
+.category-card:hover .category-icon {
+    background: #ffffff;
+
+    color: #556b2f;
+
+    transform: scale(1.1);
+}
+
+
+/* ==============================
+   CATEGORY TITLE
+   ============================== */
+
+.category-card h3 {
+    font-size: 22px;
+
+    font-weight: 700;
+
+    color: inherit;
+
+    margin: 0;
+}
+
+
+/* ==============================
+   MOBILE
+   ============================== */
+
+@media (max-width: 768px) {
+
+    .categories {
+        width: 92%;
+
+        margin: 70px auto;
+    }
+
+    .categories h2 {
+        font-size: 34px;
+    }
+
+    .categories p {
+        font-size: 15px;
+
+        margin-bottom: 30px;
+    }
+
+    .category-container {
+        grid-template-columns: repeat(2, 1fr);
+
+        gap: 15px;
+    }
+
+    .category-card {
+        padding: 25px 15px;
+    }
+
+    .category-icon {
+        width: 65px;
+
+        height: 65px;
+
+        font-size: 30px;
+    }
+
+    .category-card h3 {
+        font-size: 18px;
+    }
+}

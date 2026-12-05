@@ -1,0 +1,488 @@
+/* ===============================
+   MAIN PAGE
+================================ */
+
+.concert-page {
+    width: 100%;
+    min-height: 100vh;
+    background: #f5f7f2;
+    padding-top: 100px;
+    box-sizing: border-box;
+}
+
+
+/* ===============================
+   HERO
+================================ */
+
+.concert-hero {
+    width: 100%;
+    padding: 75px 10%;
+    text-align: center;
+
+    background: linear-gradient(
+        135deg,
+        #10120e,
+        #30391f,
+        #556b2f
+    );
+
+    color: #ffffff;
+
+    border-radius: 0 0 35px 35px;
+
+    box-sizing: border-box;
+}
+
+.concert-hero h1 {
+    font-size: 48px;
+    font-weight: 800;
+
+    margin: 0 0 18px;
+
+    line-height: 1.2;
+
+    color: #ffffff;
+}
+
+.concert-hero p {
+    max-width: 850px;
+
+    margin: auto;
+
+    font-size: 18px;
+    line-height: 1.7;
+
+    color: #e9eadf;
+}
+
+
+/* ===============================
+   SEARCH
+================================ */
+
+.concert-search {
+    width: 85%;
+
+    margin: -30px auto 0;
+
+    background: #ffffff;
+
+    display: flex;
+
+    gap: 18px;
+
+    align-items: center;
+
+    padding: 18px;
+
+    border-radius: 18px;
+
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.12);
+
+    position: relative;
+
+    z-index: 2;
+
+    box-sizing: border-box;
+}
+
+.concert-search input,
+.concert-search select {
+    flex: 1;
+
+    padding: 15px 18px;
+
+    border: 1px solid #dfe3d7;
+
+    border-radius: 12px;
+
+    font-size: 16px;
+
+    outline: none;
+
+    background: #ffffff;
+
+    color: #30351f;
+
+    box-sizing: border-box;
+}
+
+.concert-search input::placeholder {
+    color: #999;
+}
+
+.concert-search input:focus,
+.concert-search select:focus {
+    border-color: #556b2f;
+
+    box-shadow: 0 0 0 3px rgba(85, 107, 47, 0.08);
+}
+
+.concert-search button {
+    width: 170px;
+    height: 52px;
+
+    border: none;
+
+    border-radius: 12px;
+
+    background: #556b2f;
+
+    color: #ffffff;
+
+    font-size: 17px;
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.concert-search button:hover {
+    background: #718238;
+
+    transform: translateY(-2px);
+
+    box-shadow: 0 8px 18px rgba(85, 107, 47, 0.22);
+}
+
+
+/* ===============================
+   CATEGORY FILTERS
+================================ */
+
+.concert-category {
+    display: flex;
+
+    justify-content: center;
+
+    flex-wrap: wrap;
+
+    gap: 15px;
+
+    margin: 45px 0;
+}
+
+.concert-category button {
+    padding: 12px 26px;
+
+    border: 1px solid #dce0d3;
+
+    border-radius: 30px;
+
+    background: #ffffff;
+
+    color: #30351f;
+
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.06);
+
+    cursor: pointer;
+
+    font-weight: 600;
+
+    transition: 0.3s;
+}
+
+.concert-category button:hover,
+.concert-category button.active {
+    background: #556b2f;
+
+    color: #ffffff;
+
+    border-color: #556b2f;
+
+    transform: translateY(-2px);
+
+    box-shadow: 0 7px 18px rgba(85, 107, 47, 0.2);
+}
+
+
+/* ===============================
+   SECTION TITLE
+================================ */
+
+.section-title {
+    width: 85%;
+
+    margin: 0 auto 30px;
+
+    font-size: 34px;
+
+    font-weight: 800;
+
+    color: #20231c;
+}
+
+
+/* ===============================
+   GRID
+================================ */
+
+.concert-grid {
+    width: 85%;
+
+    margin: 40px auto;
+
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 30px;
+
+    padding-bottom: 70px;
+}
+
+
+/* ===============================
+   CONCERT CARD
+================================ */
+
+.concert-card {
+    position: relative;
+
+    background: #ffffff;
+
+    border-radius: 20px;
+
+    overflow: hidden;
+
+    border: 1px solid #e1e4d9;
+
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.10);
+
+    transition: 0.35s;
+}
+
+.concert-card:hover {
+    transform: translateY(-8px);
+
+    box-shadow: 0 18px 40px rgba(45, 55, 25, 0.18);
+
+    border-color: #cbd3bd;
+}
+
+
+/* ===============================
+   IMAGE
+================================ */
+
+.concert-image {
+    width: 100%;
+
+    height: 320px;
+
+    object-fit: cover;
+
+    display: block;
+
+    transition: 0.4s;
+}
+
+.concert-card:hover .concert-image {
+    transform: scale(1.04);
+}
+
+
+/* ===============================
+   CARD INFORMATION
+================================ */
+
+.concert-info {
+    padding: 20px;
+}
+
+.concert-info h2 {
+    font-size: 27px;
+
+    color: #20231c;
+
+    margin: 0 0 10px;
+}
+
+.concert-info p {
+    color: #666;
+
+    margin: 0 0 8px;
+
+    font-size: 16px;
+}
+
+.concert-info h3 {
+    color: #556b2f;
+
+    margin: 18px 0;
+
+    font-size: 26px;
+}
+
+
+/* ===============================
+   RATING
+================================ */
+
+.rating {
+    display: inline-block;
+
+    background: #eef2e5;
+
+    color: #556b2f;
+
+    padding: 6px 14px;
+
+    border-radius: 30px;
+
+    font-size: 14px;
+
+    font-weight: 700;
+
+    margin-bottom: 12px;
+}
+
+
+/* ===============================
+   LIMITED SEATS
+================================ */
+
+.seat-badge {
+    display: inline-block;
+
+    background: #f1e8d4;
+
+    color: #8a641b;
+
+    padding: 8px 15px;
+
+    border-radius: 20px;
+
+    font-weight: 700;
+
+    margin-bottom: 20px;
+}
+
+
+/* ===============================
+   VIEW DETAILS BUTTON
+================================ */
+
+.book-ticket {
+    width: 100%;
+
+    height: 55px;
+
+    border: none;
+
+    border-radius: 12px;
+
+    background: linear-gradient(
+        135deg,
+        #556b2f,
+        #718238
+    );
+
+    color: #ffffff;
+
+    font-size: 18px;
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.book-ticket:hover {
+    transform: translateY(-2px);
+
+    background: linear-gradient(
+        135deg,
+        #718238,
+        #8a963f
+    );
+
+    box-shadow: 0 10px 25px rgba(85, 107, 47, 0.25);
+}
+
+
+/* ===============================
+   MOBILE
+================================ */
+
+@media (max-width: 900px) {
+
+    .concert-hero {
+        padding: 55px 20px;
+    }
+
+    .concert-hero h1 {
+        font-size: 34px;
+    }
+
+    .concert-hero p {
+        font-size: 16px;
+    }
+
+    .concert-search {
+        width: 92%;
+
+        flex-direction: column;
+
+        margin-top: -20px;
+    }
+
+    .concert-search input,
+    .concert-search select,
+    .concert-search button {
+        width: 100%;
+    }
+
+    .concert-category {
+        padding: 0 15px;
+    }
+
+    .section-title {
+        width: 92%;
+
+        font-size: 28px;
+    }
+
+    .concert-grid {
+        width: 92%;
+
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .concert-image {
+        height: 260px;
+    }
+}
+
+
+/* ===============================
+   SMALL MOBILE
+================================ */
+
+@media (max-width: 600px) {
+
+    .concert-page {
+        padding-top: 75px;
+    }
+
+    .concert-grid {
+        grid-template-columns: 1fr;
+
+        gap: 22px;
+    }
+
+    .concert-image {
+        height: 250px;
+    }
+
+    .concert-info h2 {
+        font-size: 23px;
+    }
+
+    .concert-info h3 {
+        font-size: 23px;
+    }
+}

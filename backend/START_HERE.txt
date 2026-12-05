@@ -1,0 +1,47 @@
+EVORA BACKEND — QUICK START
+
+1. Install Python 3.10 or newer from https://www.python.org/downloads/.
+   During installation, select “Add Python to PATH”.
+
+2. Extract this entire folder. Do not run files from inside a ZIP preview.
+
+3. Double-click RUN_BACKEND.bat.
+   First run takes a few minutes because it installs Python packages and creates the database.
+
+4. When the terminal says “Starting development server”, open:
+   http://127.0.0.1:8000/
+
+5. Keep the terminal open while using the backend.
+
+PRESENTATION / REPORT DEMO:
+After RUN_BACKEND.bat has completed at least once, double-click CREATE_DEMO_DATA.bat.
+It creates a demo Event Manager, Customer, event, and confirmed booking.
+
+Demo Event Manager login:
+manager@evora.demo
+DemoPass123
+
+Demo Customer login:
+customer@evora.demo
+DemoPass123
+
+FRONTEND CONNECTION:
+Use this URL in any React/Vite/HTML frontend:
+http://127.0.0.1:8000/api
+
+First test it in a browser:
+http://127.0.0.1:8000/api/health/
+
+Use frontend_connection_example.js for ready-to-copy JavaScript API calls.
+
+EASIEST VS CODE METHOD:
+1. Double-click OPEN_IN_VS_CODE.bat.
+2. In VS Code press Ctrl + Shift + B.
+3. Wait until the terminal says: Starting development server at http://127.0.0.1:8000/
+4. Ctrl + click that link, or open http://127.0.0.1:8000/ in Chrome.
+5. Keep the VS Code terminal open while using the project.
+
+That is all. On the first run, VS Code automatically creates .venv, installs packages, and creates SQLite database.
+
+OPTIONAL DEBUGGING:
+Press F5 and select Run Evora Django Server. It automatically runs setup first.
